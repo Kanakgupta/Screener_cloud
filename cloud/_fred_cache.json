@@ -1,16 +1,16 @@
 {
-  "_fetched_at": "2026-12-01T00:27:51.764355+00:00",
+  "_fetched_at": "2026-12-02T00:26:14.241045+00:00",
   "FEDFUNDS": {
     "id": "FEDFUNDS",
     "label": "Fed Funds Rate",
     "value": 3.88,
-    "prev": 3.75,
-    "change": 0.13,
-    "change_pct": 3.47,
-    "date": "2026-10-01",
+    "prev": 3.88,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "date": "2026-11-01",
     "unit": "%",
     "freq": "monthly",
-    "next_release": "2026-12-15"
+    "next_release": "2027-01-15"
   },
   "CPIAUCSL": {
     "id": "CPIAUCSL",
