@@ -1,5 +1,5 @@
 {
-  "_fetched_at": "2026-12-04T00:25:23.607029+00:00",
+  "_fetched_at": "2026-12-10T16:10:53.204036+00:00",
   "FEDFUNDS": {
     "id": "FEDFUNDS",
     "label": "Fed Funds Rate",
@@ -15,14 +15,14 @@
   "CPIAUCSL": {
     "id": "CPIAUCSL",
     "label": "CPI (All Urban)",
-    "value": 337.476,
-    "prev": 336.298,
-    "change": 1.18,
-    "change_pct": 0.35,
-    "date": "2026-10-01",
+    "value": 337.196,
+    "prev": 337.476,
+    "change": -0.28,
+    "change_pct": -0.08,
+    "date": "2026-11-01",
     "unit": "Index",
     "freq": "monthly",
-    "next_release": "2026-12-15"
+    "next_release": "2027-01-15"
   },
   "PPIFIS": {
     "id": "PPIFIS",
@@ -51,26 +51,26 @@
   "UNRATE": {
     "id": "UNRATE",
     "label": "Unemployment Rate",
-    "value": 4.1,
-    "prev": 4.2,
+    "value": 4.0,
+    "prev": 4.1,
     "change": -0.1,
-    "change_pct": -2.38,
-    "date": "2026-10-01",
+    "change_pct": -2.44,
+    "date": "2026-11-01",
     "unit": "%",
     "freq": "monthly",
-    "next_release": "2026-12-15"
+    "next_release": "2027-01-15"
   },
   "PAYEMS": {
     "id": "PAYEMS",
     "label": "Non-Farm Payrolls",
-    "value": 159293.0,
-    "prev": 159128.0,
-    "change": 165.0,
-    "change_pct": 0.1,
-    "date": "2026-10-01",
+    "value": 159209.0,
+    "prev": 159215.0,
+    "change": -6.0,
+    "change_pct": -0.0,
+    "date": "2026-11-01",
     "unit": "K",
     "freq": "monthly",
-    "next_release": "2026-12-15"
+    "next_release": "2027-01-15"
   },
   "UMCSENT": {
     "id": "UMCSENT",
