@@ -358,6 +358,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/ANVS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/ANY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/AOD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/AOMC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/AOMR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/AON.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/AORT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -718,6 +719,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/BGY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/BH-A.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/BH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/BHAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/BHAV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/BHB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/BHC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -1979,6 +1981,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/FDS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/FDSB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/FDUS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/FDVS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/FDX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/FDXF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/FE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3596,6 +3599,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/MZYX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NABL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NAC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/NACB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NAD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NAGE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NAII.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3791,6 +3795,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/NTCL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NTCT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NTGR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/NTH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NTHI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NTIC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/NTIP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3950,6 +3955,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/OMF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/OMH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/OMSE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/OMSW.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/ON.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/ONB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/ONCH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -3980,6 +3986,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/OPLN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/OPNW.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/OPP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/OPRA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/OPRT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/OPRX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/OPTH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -5238,6 +5245,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/TLS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TLSA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TLSI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/TLWR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TLYS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TMC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -5302,6 +5310,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/TRI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TRIN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TRIP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/TRLN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TRLV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TRMB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TRMD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -5332,6 +5341,7 @@
   <url><loc>https://heraiscreener.com/usa/stocks/TSCO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TSEM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TSEOF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/TSGB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TSHA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TSI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/TSLA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -5903,18 +5913,19 @@
   <url><loc>https://heraiscreener.com/usa/stocks/ZWS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/ZYBT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/ZYME.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/stocks/ZYMX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/stocks/ZYN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/sectors/unknown.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/sectors/healthcare.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/financial-services.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/sectors/healthcare.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/technology.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/industrials.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/consumer-cyclical.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/basic-materials.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/real-estate.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/communication-services.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/sectors/energy.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/consumer-defensive.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/sectors/energy.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/sectors/unknown.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/sectors/utilities.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/real-estate/index.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://heraiscreener.com/usa/real-estate/state/alabama.html</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -6272,6 +6283,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/ABTS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ATCH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AURE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/AXG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BENF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BLNE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BTBT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6286,8 +6298,12 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/ICMB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/INV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LDI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MATH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MEGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NCPL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PAPL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/PLUT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/PMAX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PNBK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PWCM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RILY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6303,6 +6319,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/GSHD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MBI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OXBR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/ZBAO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AARD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ABOS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ACRV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6310,11 +6327,13 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/ACXP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AEON.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AIM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/AKAN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ALDX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ALLO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ALLR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ALZN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ANVS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/APLM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/APVO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ARMP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ATNM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6363,6 +6382,8 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/FBLG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FLNA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GANX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GDTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GELS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GERN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GOSS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GUTS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6381,6 +6402,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/INM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/INMB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/INO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/IVA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/IVVD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/JUNS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/KAPA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6391,6 +6413,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/LNAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LTRN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MBIO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MENS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MGX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MIRA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MIST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6412,32 +6435,42 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/PHIO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PLRX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PLUR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/POM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PRQR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PTHS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/QNTM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RANI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RARE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/RDGT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RNAZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RNTX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RNXT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/SLBT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SNGX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SNTI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/SPRC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SPRY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/STRO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/SXTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TCRX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TELO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TLPH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/TLSA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TNYA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TPST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TRAW.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TVGN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/URGN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/VRAX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/VRXA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/VTGN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/XRTX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/YCBD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ACH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AIDX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BDMD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BEAT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BMGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CATX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/COCH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CODX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6457,6 +6490,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/MDAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MGRX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MLSS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MNDR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MYO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NIVF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NMTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6475,6 +6509,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/VTAK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/VVOS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/XWEL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/ZCMD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ZTEK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AMOD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AMST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6483,8 +6518,10 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/AZIO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BIRD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BLIN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BMR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BZAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CISO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/CLPS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CRGO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CSAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CTM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6496,50 +6533,72 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/DVLT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/EXYN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FUSE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GMM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GYGY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/HLSQ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/HODO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/HUBC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ILLR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/INTZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/JTAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/KNRX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LIDR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/LZMH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/NVNI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OBAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OLB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/ORKT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OWLS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PSQH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/RCT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RDZN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/REKR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RKTO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/RMSG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SOAR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/TAOP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/TDTH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/TGHL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/UPLD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/VERI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/VIDA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/VS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/WETO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/YXT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/YYAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ZENA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GCTS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PRSO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SMTK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/AGLT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/AGMH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AIMD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ARBE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BOXL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CLRO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/EBON.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/FEBO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FOXX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GNSS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GPRO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/IMTE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MITQ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MSN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MTEK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NEON.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NUR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/QCLS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/QTEX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/REFR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RIME.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SCKT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SOBR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/SYNX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/UAVS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/USBC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/VTIX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/YIBO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BAOS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BFLR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BZFD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CAST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6550,11 +6609,13 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/FNGR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GDC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GETY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GIBO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GXAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/IQST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/KWM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LCFY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LVO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MNY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ONFO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OPTU.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6565,28 +6626,41 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/TRUG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/UONEK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/UPXI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/WIMI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/XHLD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/ZNB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/AZI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BQ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BRAG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BXBL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CENN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/CLIK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CNTY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CRMT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/DBGI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/DCX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/DOGZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/DSS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ECX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/EJH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ESYN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FFAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FLL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GRSD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GRWG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/JEM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/JZXN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/LANV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LESL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LVWR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MKDW.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MYSZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NCL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NTRP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NTZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NWTG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ORBS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/PLBL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PLBY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PLCE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PRPL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6600,6 +6674,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/SSM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TRNR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/VFS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/WBUY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/WKHS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/WKSP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/XELB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6613,9 +6688,17 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/CHGG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CLNN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/COOT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/EDTK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/EPSM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/FAMI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/FCHL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FRTT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GNLN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GNS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GROV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GSUN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/IBG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/JDZG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/KIDZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LOCL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NAII.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6630,55 +6713,79 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/XXII.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ZVIA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ABAT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/AGXI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AIAI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BCHT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BGMS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BLNK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BURU.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CBAT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/CDTG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CDZI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CIRC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CJMB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/DETX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/DXST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/EVTL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FBDT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/FGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FJET.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FLUX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FLYX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GCDT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GPUS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/GVH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/GWH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/HIHO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/HTZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/HUHU.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/HYFM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ICON.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/IPDN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/IVDA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/JELD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/KAZR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/KITT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/KSCP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LASE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/LGPS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/LIQT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/LNKS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MIMI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/MTEN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NPWR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NXAT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OLOX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OPTT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PHGE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PLAG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/PMEC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/POLA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/PSIG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/QNME.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RAIN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/RAYA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SDST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SHIM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SIDU.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SKYX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/SLGB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SLND.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SRFM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/SUGP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/TRBG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/UP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/VNTG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/WATR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/WFF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/WXM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/XRX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/XTIA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/YFOR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/ZTG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ASTI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BEEM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BRN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6686,6 +6793,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/EU.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FTCI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/JAGU.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/RUBI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SKYQ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SMXT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SOC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6696,6 +6804,7 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/AUST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AVD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BAK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BGLC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/BIOX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/CAPS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6709,20 +6818,27 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/LOOP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/MERC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NAK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/NAMM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NEXM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NMG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/OMEX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PLG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/PZG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/RETO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/SEED.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SID.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/SNES.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/TREO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/WWR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/YMAT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AGIG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BRNX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/HTOO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/NXXT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/STEM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AHT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/AIRE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/DUO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/ELME.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/EUDA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/FTHM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -6733,117 +6849,11 @@
   <url><loc>https://heraiscreener.com/usa/risk-radar/OPAD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RENX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/RFL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/AGMH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/AGXI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/AKAN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/ALPS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/APLM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/AXG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/AZI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BAOS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BDMD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BGI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BMGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BMR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BQ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BRNX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/BTTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/CDTG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/CLIK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/CLPS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/DCX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/DOGZ.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/DUO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/DXST.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/EBON.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/EDTK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/EJH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/EPSM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/FAMI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/FCHL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/FEBO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/FGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/FTRK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GCDT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GDTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GELS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GIBO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GMM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GNS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GSUN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/GVH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/HTOO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/HUBC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/HUHU.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/IBG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/IMC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/IMTE.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/IVA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/JDZG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/JEM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/JZXN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/KAZR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/KNRX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/LANV.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/LGPS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/LNKS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/LZMH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MATH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MEGL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MENS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MIMI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MKDW.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MNDR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MTEK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/MTEN.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/NAMM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/NVNI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/ORKT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/PLBL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/PLUT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/PMAX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/PMEC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/POM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/PSIG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/QTEX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/RAYA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/RCT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/RDGT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/RETO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/RMSG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/RUBI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SEED.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SLBT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SLGB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SMJF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SPRC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SUGP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SXTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/SYNX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/TAOP.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/TDTH.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/TGHL.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/TLSA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/TRBG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/UK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/VNTG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/VRAX.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/VRXA.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/WATR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/WBUY.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/WETO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/WFF.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/WIMI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/WXM.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/YFOR.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/YIBO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/YMAT.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/ZBAO.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/ZCMD.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/ZNB.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-  <url><loc>https://heraiscreener.com/usa/risk-radar/ZTG.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/ALPS.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BGI.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/BTTC.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://heraiscreener.com/usa/risk-radar/FTRK.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/sector/bank-finance.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/sector/insurance.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
   <url><loc>https://heraiscreener.com/usa/risk-radar/sector/pharma-biotech.html</loc><lastmod>2026-12-10</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>

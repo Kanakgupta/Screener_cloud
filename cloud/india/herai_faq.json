@@ -29,7 +29,7 @@
         "reversal",
         "undervalued"
       ],
-      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **MCX**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High revenue growth\n- **RAJPALAYAM**\n  Setup: Top YTD\n  Also strong on: High earnings growth, Low P/E (value), Low P/B\n- **SIGMAADV**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High revenue growth\n- **HINDPETRO**\n  Setup: Golden cross\n  Also strong on: High free cash flow, Low P/E (value), High dividend\n- **ORCHASP**\n  Setup: High momentum, 3-month momentum, Multi-EMA breakout\n  Also strong on: Low P/B\n- **SUPREMEENG**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High earnings growth\n- **SHUKRAPHAR**\n  Setup: 3-month momentum\n  Also strong on: High earnings growth, High revenue growth\n- **IMPAL**\n  Setup: Multi-EMA breakout\n  Also strong on: Low debt, High dividend\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
+      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **SIGMAADV**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High revenue growth\n- **ORCHASP**\n  Setup: High momentum, 3-month momentum, Multi-EMA breakout\n  Also strong on: Low P/B\n- **MCX**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High revenue growth\n- **HINDPETRO**\n  Setup: Golden cross\n  Also strong on: High free cash flow, Low P/E (value), High dividend\n- **RAJPALAYAM**\n  Setup: Top YTD\n  Also strong on: High earnings growth, Low P/E (value), Low P/B\n- **VIJIFIN**\n  Setup: Top YTD\n  Also strong on: High earnings growth, High revenue growth\n- **GCSL**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High earnings growth\n- **JAYKAY**\n  Setup: Multi-EMA breakout\n  Also strong on: High earnings growth, High revenue growth\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
       "sources": [
         {
           "title": "Top YTD",
@@ -40,32 +40,12 @@
           "url": "/india/screens/high-roe.html"
         },
         {
-          "title": "High free cash flow",
-          "url": "/india/screens/high-fcf.html"
-        },
-        {
-          "title": "High revenue growth",
-          "url": "/india/screens/high-rev-growth.html"
-        },
-        {
           "title": "High earnings growth",
           "url": "/india/screens/high-earnings-growth.html"
         },
         {
-          "title": "Low P/E (value)",
-          "url": "/india/screens/low-pe.html"
-        },
-        {
-          "title": "Low P/B",
-          "url": "/india/screens/low-pb.html"
-        },
-        {
-          "title": "Golden cross",
-          "url": "/india/screens/golden-cross.html"
-        },
-        {
-          "title": "High dividend",
-          "url": "/india/screens/high-dividend.html"
+          "title": "High revenue growth",
+          "url": "/india/screens/high-rev-growth.html"
         },
         {
           "title": "High momentum",
@@ -80,8 +60,24 @@
           "url": "/india/screens/ema-multi-up-5d.html"
         },
         {
-          "title": "Low debt",
-          "url": "/india/screens/low-debt.html"
+          "title": "Low P/B",
+          "url": "/india/screens/low-pb.html"
+        },
+        {
+          "title": "High free cash flow",
+          "url": "/india/screens/high-fcf.html"
+        },
+        {
+          "title": "Golden cross",
+          "url": "/india/screens/golden-cross.html"
+        },
+        {
+          "title": "Low P/E (value)",
+          "url": "/india/screens/low-pe.html"
+        },
+        {
+          "title": "High dividend",
+          "url": "/india/screens/high-dividend.html"
         }
       ]
     },
@@ -100,7 +96,7 @@
         "breakout",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**RSI oversold**\n- **CEREBRAINT** — Cerebra Integrated Technologies Limited · Mkt Cap: ₹19.71 Cr · Price: 1.76 · P/E: -0.27 · Fwd P/E: - · Δ P/E: - · ROCE %: -86.41%\n- **IMPEXFERRO** — Impex Ferro Tech Limited · Mkt Cap: ₹43.53 Cr · Price: 4.95 · P/E: -6.78 · PEG: -0.25 · Fwd P/E: - · Δ P/E: -\n- **DHARAN** — Dharan Infra-EPC Limited · Mkt Cap: ₹47.06 Cr · Price: 0.09 · P/E: -1.64 · Fwd P/E: - · Δ P/E: - · ROCE %: -3.51%\n- **SECURKLOUD** — SecureKloud Technologies Limited · Mkt Cap: ₹29.47 Cr · Price: 8.82 · P/E: -0.22 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **SKIL** — SKIL Infrastructure Limited · Mkt Cap: ₹19.71 Cr · Price: 0.91 · P/E: -1.32 · PEG: -0.03 · Fwd P/E: - · Δ P/E: -\n- **LASA** — Lasa Supergenerics Limited · Mkt Cap: ₹18.94 Cr · Price: 3.78 · P/E: -0.56 · PEG: -0.14 · Fwd P/E: - · Δ P/E: -\n\n**Near 52-week low**\n- **AAKASH** — Aakash Exploration Services Limited · Mkt Cap: ₹71.28 Cr · Price: 7.04 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 9.56%\n- **ABCIND** — ABC Industries India Limited · Mkt Cap: ₹344.94 Cr · Price: 157.05 · P/E: 21.43 · PEG: 0.24 · Fwd P/E: 13.79 · Δ P/E: Δ 7.64\n- **ABCOTS** — A B Cotspin India Limited · Mkt Cap: ₹356.51 Cr · Price: 162.32 · P/E: 25.32 · PEG: 0.28 · Fwd P/E: 20.84 · Δ P/E: Δ 4.48\n- **AFSL** — Abans Financial Services Limited · Mkt Cap: ₹1,018.24 Cr · Price: 201.00 · P/E: 9.67 · PEG: 0.67 · Fwd P/E: 9.98 · Δ P/E: Δ -0.31\n- **AGASTYAEN** — Agastya Energy and Infrastructure Limited · Mkt Cap: ₹95.60 Cr · Price: 36.91 · P/E: -6.04 · Fwd P/E: - · Δ P/E: - · ROCE %: -15.69%\n- **ANNAPURNA** — Annapurna Swadisht Limited · Mkt Cap: ₹214.97 Cr · Price: 98.52 · P/E: 6.73 · PEG: 0.11 · Fwd P/E: 4.30 · Δ P/E: Δ 2.43\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**RSI oversold**\n- **CEREBRAINT** — Cerebra Integrated Technologies Limited · Mkt Cap: ₹19.71 Cr · Price: 1.76 · P/E: -0.27 · Fwd P/E: - · Δ P/E: - · ROCE %: -86.41%\n- **IMPEXFERRO** — Impex Ferro Tech Limited · Mkt Cap: ₹43.53 Cr · Price: 4.95 · P/E: -6.78 · PEG: -0.25 · Fwd P/E: - · Δ P/E: -\n- **DHARAN** — Dharan Infra-EPC Limited · Mkt Cap: ₹47.06 Cr · Price: 0.09 · P/E: -1.64 · Fwd P/E: - · Δ P/E: - · ROCE %: -3.51%\n- **SECURKLOUD** — SecureKloud Technologies Limited · Mkt Cap: ₹29.47 Cr · Price: 8.82 · P/E: -0.22 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **SKIL** — SKIL Infrastructure Limited · Mkt Cap: ₹19.71 Cr · Price: 0.91 · P/E: -1.32 · PEG: -0.03 · Fwd P/E: - · Δ P/E: -\n- **LASA** — Lasa Supergenerics Limited · Mkt Cap: ₹18.94 Cr · Price: 3.78 · P/E: -0.56 · PEG: -0.14 · Fwd P/E: - · Δ P/E: -\n\n**Near 52-week low**\n- **AAKASH** — Aakash Exploration Services Limited · Mkt Cap: ₹71.28 Cr · Price: 7.04 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 9.56%\n- **ABCIND** — ABC Industries India Limited · Mkt Cap: ₹344.94 Cr · Price: 157.05 · P/E: 21.43 · PEG: 0.24 · Fwd P/E: 13.79 · Δ P/E: Δ 7.64\n- **ABCOTS** — A B Cotspin India Limited · Mkt Cap: ₹356.51 Cr · Price: 162.32 · P/E: 25.32 · PEG: 0.28 · Fwd P/E: 20.84 · Δ P/E: Δ 4.48\n- **AFSL** — Abans Financial Services Limited · Mkt Cap: ₹1,018.24 Cr · Price: 201.00 · P/E: 9.67 · PEG: 0.67 · Fwd P/E: 9.98 · Δ P/E: Δ -0.31\n- **AGASTYAEN** — Agastya Energy and Infrastructure Limited · Mkt Cap: ₹95.60 Cr · Price: 36.91 · P/E: -6.04 · Fwd P/E: - · Δ P/E: - · ROCE %: -15.69%\n- **ANNAPURNA** — Annapurna Swadisht Limited · Mkt Cap: ₹214.97 Cr · Price: 98.52 · P/E: 6.73 · PEG: 0.11 · Fwd P/E: 4.77 · Δ P/E: Δ 1.96\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "RSI oversold",
@@ -254,7 +250,7 @@
         "dividend",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High ROE**\n- **FLFL** — Future Lifestyle Fashions Limited · Mkt Cap: ₹18.16 Cr · Price: 0.90 · P/E: -0.02 · Fwd P/E: 0.10 · Δ P/E: Δ -0.12 · ROCE %: -\n- **TARAPUR** — Tarapur Transformers Limited · Mkt Cap: ₹25.17 Cr · Price: 12.91 · P/E: -10.17 · PEG: -0.34 · Fwd P/E: - · Δ P/E: -\n- **KSOLVES** — Ksolves India Limited · Mkt Cap: ₹501.33 Cr · Price: 211.35 · P/E: 14.60 · PEG: 1.26 · Fwd P/E: 14.60 · Δ P/E: Δ 0.00\n- **SPARC** — Sun Pharma Advanced Research Company Limited · Mkt Cap: ₹5,717.10 Cr · Price: 176.17 · P/E: 3.68 · PEG: 0.01 · Fwd P/E: 3.18 · Δ P/E: Δ 0.50\n- **PGHH** — Procter & Gamble Hygiene and Health Care Limited · Mkt Cap: ₹22,401.15 Cr · Price: 6,901.00 · P/E: 26.15 · PEG: 1.85 · Fwd P/E: 23.28 · Δ P/E: Δ 2.87\n- **FLEXITUFF** — Flexituff Ventures International Limited · Mkt Cap: ₹9.72 Cr · Price: 2.96 · P/E: -0.07 · Fwd P/E: - · Δ P/E: - · ROCE %: 47.48%\n\n**High margin**\n- **MAHSCOOTER** — Bajaj Nivesh Limited · Mkt Cap: ₹14,565.71 Cr · Price: 12,745.00 · P/E: 46.91 · PEG: 2.81 · Fwd P/E: 32.38 · Δ P/E: Δ 14.53\n- **IRIS** — IRIS RegTech Solutions Limited · Mkt Cap: ₹418.50 Cr · Price: 203.47 · P/E: 29.83 · PEG: 0.14 · Fwd P/E: 14.91 · Δ P/E: Δ 14.92\n- **JAYKAY** — Jaykay Enterprises Limited · Mkt Cap: ₹2,991.87 Cr · Price: 212.17 · P/E: 13.60 · PEG: 0.06 · Fwd P/E: 6.80 · Δ P/E: Δ 6.80\n- **MONARCH** — Monarch Networth Capital Limited · Mkt Cap: ₹2,491.80 Cr · Price: 314.35 · P/E: 13.78 · PEG: 0.22 · Fwd P/E: 11.35 · Δ P/E: Δ 2.43\n- **TATAINVEST** — Tata Investment Corporation Limited · Mkt Cap: ₹32,115.36 Cr · Price: 634.75 · P/E: 74.07 · PEG: 3.73 · Fwd P/E: 53.30 · Δ P/E: Δ 20.77\n- **JSWHL** — JSW Holdings Limited · Mkt Cap: ₹12,059.74 Cr · Price: 10,865.00 · P/E: 82.24 · Fwd P/E: 109.81 · Δ P/E: Δ -27.57 · ROCE %: 0.44%\n\n**High free cash flow**\n- **HDFCBANK** — HDFC Bank Limited · Mkt Cap: ₹13.15 L Cr · Price: 854.00 · P/E: 18.67 · PEG: 1.5 · Fwd P/E: 13.94 · Δ P/E: Δ 4.73\n- **BHARTIARTL** — Bharti Airtel Limited · Mkt Cap: ₹12.19 L Cr · Price: 2,000.00 · P/E: 45.08 · PEG: 0.95 · Fwd P/E: 24.17 · Δ P/E: Δ 20.91\n- **RELIANCE** — Reliance Industries Limited · Mkt Cap: ₹17.31 L Cr · Price: 1,278.80 · P/E: 21.42 · PEG: 3.25 · Fwd P/E: 17.33 · Δ P/E: Δ 4.09\n- **ICICIBANK** — ICICI Bank Limited · Mkt Cap: ₹11.89 L Cr · Price: 1,660.00 · P/E: 22.20 · PEG: 1.32 · Fwd P/E: 16.90 · Δ P/E: Δ 5.30\n- **ONGC** — Oil and Natural Gas Corporation Limited · Mkt Cap: ₹2.79 L Cr · Price: 221.40 · P/E: 6.72 · PEG: 1.64 · Fwd P/E: 5.36 · Δ P/E: Δ 1.36\n- **TCS** — Tata Consultancy Services Limited · Mkt Cap: ₹9.66 L Cr · Price: 2,670.10 · P/E: 19.63 · PEG: 3.7 · Fwd P/E: 16.61 · Δ P/E: Δ 3.02\n\n**Low debt**\n- **21STCENMGM** — Twentyfirst Century Management Services Limited · Mkt Cap: ₹50.30 Cr · Price: 47.90 · P/E: -2.09 · Fwd P/E: - · Δ P/E: - · ROCE %: -72.17%\n- **3PLAND** — 3P Land Holdings Limited · Mkt Cap: ₹54.79 Cr · Price: 30.44 · P/E: 25.16 · PEG: 2.03 · Fwd P/E: 24.14 · Δ P/E: Δ 1.02\n- **AAATECH** — AAA Technologies Limited · Mkt Cap: ₹108.60 Cr · Price: 84.67 · P/E: 52.59 · Fwd P/E: 89.48 · Δ P/E: Δ -36.89 · ROCE %: 4.36%\n- **ABMKNO** — ABM Knowledgeware Limited · Mkt Cap: ₹341.22 Cr · Price: 170.59 · P/E: 36.11 · Fwd P/E: 54.99 · Δ P/E: Δ -18.88 · ROCE %: 6.04%\n- **ADDIND** — Addi Industries Limited · Mkt Cap: ₹80.22 Cr · Price: 74.30 · P/E: 47.03 · Fwd P/E: 64.66 · Δ P/E: Δ -17.63 · ROCE %: 4.30%\n- **AGRITECH** — Agri-tech (India) Limited · Mkt Cap: ₹50.57 Cr · Price: 85.14 · P/E: -53.76 · Fwd P/E: - · Δ P/E: - · ROCE %: -0.95%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High ROE**\n- **FLFL** — Future Lifestyle Fashions Limited · Mkt Cap: ₹18.16 Cr · Price: 0.90 · P/E: -0.02 · Fwd P/E: 0.10 · Δ P/E: Δ -0.12 · ROCE %: -\n- **TARAPUR** — Tarapur Transformers Limited · Mkt Cap: ₹25.17 Cr · Price: 12.91 · P/E: -10.17 · PEG: -0.34 · Fwd P/E: - · Δ P/E: -\n- **KSOLVES** — Ksolves India Limited · Mkt Cap: ₹501.33 Cr · Price: 211.35 · P/E: 14.60 · PEG: 1.26 · Fwd P/E: 14.60 · Δ P/E: Δ 0.00\n- **SPARC** — Sun Pharma Advanced Research Company Limited · Mkt Cap: ₹5,717.10 Cr · Price: 176.17 · P/E: 3.68 · PEG: 0.01 · Fwd P/E: 3.18 · Δ P/E: Δ 0.50\n- **PGHH** — Procter & Gamble Hygiene and Health Care Limited · Mkt Cap: ₹22,401.15 Cr · Price: 6,901.00 · P/E: 26.15 · PEG: 1.85 · Fwd P/E: 23.28 · Δ P/E: Δ 2.87\n- **FLEXITUFF** — Flexituff Ventures International Limited · Mkt Cap: ₹9.72 Cr · Price: 2.96 · P/E: -0.07 · Fwd P/E: - · Δ P/E: - · ROCE %: 47.48%\n\n**High margin**\n- **BAJAJNIV** — Bajaj Nivesh Limited · Mkt Cap: ₹14,565.71 Cr · Price: 12,745.00 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 1.00%\n- **MAHSCOOTER** — Bajaj Nivesh Limited · Mkt Cap: ₹14,565.71 Cr · Price: 12,745.00 · P/E: 46.91 · PEG: 2.81 · Fwd P/E: 32.38 · Δ P/E: Δ 14.53\n- **IRIS** — IRIS RegTech Solutions Limited · Mkt Cap: ₹418.50 Cr · Price: 203.47 · P/E: 29.83 · PEG: 0.14 · Fwd P/E: 14.91 · Δ P/E: Δ 14.92\n- **JAYKAY** — Jaykay Enterprises Limited · Mkt Cap: ₹2,991.87 Cr · Price: 212.17 · P/E: 13.60 · PEG: 0.06 · Fwd P/E: 6.80 · Δ P/E: Δ 6.80\n- **MONARCH** — Monarch Networth Capital Limited · Mkt Cap: ₹2,491.80 Cr · Price: 314.35 · P/E: 13.78 · PEG: 0.22 · Fwd P/E: 11.35 · Δ P/E: Δ 2.43\n- **TATAINVEST** — Tata Investment Corporation Limited · Mkt Cap: ₹32,115.36 Cr · Price: 634.75 · P/E: 74.07 · PEG: 3.73 · Fwd P/E: 53.30 · Δ P/E: Δ 20.77\n\n**High free cash flow**\n- **HDFCBANK** — HDFC Bank Limited · Mkt Cap: ₹13.15 L Cr · Price: 854.00 · P/E: 18.67 · PEG: 1.5 · Fwd P/E: 13.94 · Δ P/E: Δ 4.73\n- **BHARTIARTL** — Bharti Airtel Limited · Mkt Cap: ₹12.19 L Cr · Price: 2,000.00 · P/E: 45.08 · PEG: 0.95 · Fwd P/E: 24.17 · Δ P/E: Δ 20.91\n- **RELIANCE** — Reliance Industries Limited · Mkt Cap: ₹17.31 L Cr · Price: 1,278.80 · P/E: 21.42 · PEG: 3.25 · Fwd P/E: 17.33 · Δ P/E: Δ 4.09\n- **ICICIBANK** — ICICI Bank Limited · Mkt Cap: ₹11.89 L Cr · Price: 1,660.00 · P/E: 22.20 · PEG: 1.32 · Fwd P/E: 16.90 · Δ P/E: Δ 5.30\n- **ONGC** — Oil and Natural Gas Corporation Limited · Mkt Cap: ₹2.79 L Cr · Price: 221.40 · P/E: 6.72 · PEG: 1.64 · Fwd P/E: 5.36 · Δ P/E: Δ 1.36\n- **TCS** — Tata Consultancy Services Limited · Mkt Cap: ₹9.66 L Cr · Price: 2,670.10 · P/E: 19.63 · PEG: 3.7 · Fwd P/E: 16.61 · Δ P/E: Δ 3.02\n\n**Low debt**\n- **21STCENMGM** — Twentyfirst Century Management Services Limited · Mkt Cap: ₹50.30 Cr · Price: 47.90 · P/E: -2.09 · Fwd P/E: - · Δ P/E: - · ROCE %: -72.17%\n- **3PLAND** — 3P Land Holdings Limited · Mkt Cap: ₹54.79 Cr · Price: 30.44 · P/E: 25.16 · PEG: 2.03 · Fwd P/E: 24.14 · Δ P/E: Δ 1.02\n- **AAATECH** — AAA Technologies Limited · Mkt Cap: ₹108.60 Cr · Price: 84.67 · P/E: 52.59 · Fwd P/E: 89.48 · Δ P/E: Δ -36.89 · ROCE %: 4.36%\n- **ABMKNO** — ABM Knowledgeware Limited · Mkt Cap: ₹341.22 Cr · Price: 170.59 · P/E: 36.11 · Fwd P/E: 54.99 · Δ P/E: Δ -18.88 · ROCE %: 6.04%\n- **ADDIND** — Addi Industries Limited · Mkt Cap: ₹80.22 Cr · Price: 74.30 · P/E: 47.03 · Fwd P/E: 64.66 · Δ P/E: Δ -17.63 · ROCE %: 4.30%\n- **AGRITECH** — Agri-tech (India) Limited · Mkt Cap: ₹50.57 Cr · Price: 85.14 · P/E: -53.76 · Fwd P/E: - · Δ P/E: - · ROCE %: -0.95%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "High ROE",
@@ -320,7 +316,7 @@
         "reversal",
         "undervalued"
       ],
-      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **MCX**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High revenue growth\n- **RAJPALAYAM**\n  Setup: Top YTD\n  Also strong on: High earnings growth, Low P/E (value), Low P/B\n- **SIGMAADV**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High revenue growth\n- **HINDPETRO**\n  Setup: Golden cross\n  Also strong on: High free cash flow, Low P/E (value), High dividend\n- **ORCHASP**\n  Setup: High momentum, 3-month momentum, Multi-EMA breakout\n  Also strong on: Low P/B\n- **SUPREMEENG**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High earnings growth\n- **SHUKRAPHAR**\n  Setup: 3-month momentum\n  Also strong on: High earnings growth, High revenue growth\n- **IMPAL**\n  Setup: Multi-EMA breakout\n  Also strong on: Low debt, High dividend\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
+      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **SIGMAADV**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High revenue growth\n- **ORCHASP**\n  Setup: High momentum, 3-month momentum, Multi-EMA breakout\n  Also strong on: Low P/B\n- **MCX**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High revenue growth\n- **HINDPETRO**\n  Setup: Golden cross\n  Also strong on: High free cash flow, Low P/E (value), High dividend\n- **RAJPALAYAM**\n  Setup: Top YTD\n  Also strong on: High earnings growth, Low P/E (value), Low P/B\n- **VIJIFIN**\n  Setup: Top YTD\n  Also strong on: High earnings growth, High revenue growth\n- **GCSL**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High earnings growth\n- **JAYKAY**\n  Setup: Multi-EMA breakout\n  Also strong on: High earnings growth, High revenue growth\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
       "sources": [
         {
           "title": "Top YTD",
@@ -331,32 +327,12 @@
           "url": "/india/screens/high-roe.html"
         },
         {
-          "title": "High free cash flow",
-          "url": "/india/screens/high-fcf.html"
-        },
-        {
-          "title": "High revenue growth",
-          "url": "/india/screens/high-rev-growth.html"
-        },
-        {
           "title": "High earnings growth",
           "url": "/india/screens/high-earnings-growth.html"
         },
         {
-          "title": "Low P/E (value)",
-          "url": "/india/screens/low-pe.html"
-        },
-        {
-          "title": "Low P/B",
-          "url": "/india/screens/low-pb.html"
-        },
-        {
-          "title": "Golden cross",
-          "url": "/india/screens/golden-cross.html"
-        },
-        {
-          "title": "High dividend",
-          "url": "/india/screens/high-dividend.html"
+          "title": "High revenue growth",
+          "url": "/india/screens/high-rev-growth.html"
         },
         {
           "title": "High momentum",
@@ -371,8 +347,24 @@
           "url": "/india/screens/ema-multi-up-5d.html"
         },
         {
-          "title": "Low debt",
-          "url": "/india/screens/low-debt.html"
+          "title": "Low P/B",
+          "url": "/india/screens/low-pb.html"
+        },
+        {
+          "title": "High free cash flow",
+          "url": "/india/screens/high-fcf.html"
+        },
+        {
+          "title": "Golden cross",
+          "url": "/india/screens/golden-cross.html"
+        },
+        {
+          "title": "Low P/E (value)",
+          "url": "/india/screens/low-pe.html"
+        },
+        {
+          "title": "High dividend",
+          "url": "/india/screens/high-dividend.html"
         }
       ]
     },
@@ -457,7 +449,7 @@
         "reversal-oversold",
         "quality"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Near 52-week low**\n- **AAKASH** — Aakash Exploration Services Limited · Mkt Cap: ₹71.28 Cr · Price: 7.04 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 9.56%\n- **ABCIND** — ABC Industries India Limited · Mkt Cap: ₹344.94 Cr · Price: 157.05 · P/E: 21.43 · PEG: 0.24 · Fwd P/E: 13.79 · Δ P/E: Δ 7.64\n- **ABCOTS** — A B Cotspin India Limited · Mkt Cap: ₹356.51 Cr · Price: 162.32 · P/E: 25.32 · PEG: 0.28 · Fwd P/E: 20.84 · Δ P/E: Δ 4.48\n- **AFSL** — Abans Financial Services Limited · Mkt Cap: ₹1,018.24 Cr · Price: 201.00 · P/E: 9.67 · PEG: 0.67 · Fwd P/E: 9.98 · Δ P/E: Δ -0.31\n- **AGASTYAEN** — Agastya Energy and Infrastructure Limited · Mkt Cap: ₹95.60 Cr · Price: 36.91 · P/E: -6.04 · Fwd P/E: - · Δ P/E: - · ROCE %: -15.69%\n- **ANNAPURNA** — Annapurna Swadisht Limited · Mkt Cap: ₹214.97 Cr · Price: 98.52 · P/E: 6.73 · PEG: 0.11 · Fwd P/E: 4.30 · Δ P/E: Δ 2.43\n\n**Low P/E (value)**\n- **SUPREMEINF** — Supreme Infrastructure India Limited · Mkt Cap: ₹517.06 Cr · Price: 53.03 · P/E: 0.02 · PEG: 0.0 · Fwd P/E: 0.01 · Δ P/E: Δ 0.01\n- **GAYAPROJ** — Gayatri Projects Limited · Mkt Cap: ₹316.18 Cr · Price: 16.89 · P/E: 0.15 · PEG: 0.0 · Fwd P/E: 0.07 · Δ P/E: Δ 0.08\n- **GTL** — GTL Limited · Mkt Cap: ₹100.98 Cr · Price: 6.42 · P/E: 0.17 · PEG: 0.0 · Fwd P/E: 0.09 · Δ P/E: Δ 0.08\n- **MBECL** — McNally Bharat Engineering Company Limited · Mkt Cap: ₹1,155.33 Cr · Price: 346.60 · P/E: 0.31 · PEG: 0.0 · Fwd P/E: 0.17 · Δ P/E: Δ 0.14\n- **VISACHROME** — VISA Chrome Limited · Mkt Cap: ₹391.49 Cr · Price: 30.28 · P/E: 0.35 · Fwd P/E: 0.41 · Δ P/E: Δ -0.06 · ROCE %: -\n- **KIRIINDUS** — Kiri Industries Limited · Mkt Cap: ₹2,872.68 Cr · Price: 478.60 · P/E: 0.53 · PEG: 0.0 · Fwd P/E: 0.27 · Δ P/E: Δ 0.26\n\n**Low P/B**\n- **FEL** — Future Enterprises Limited · Mkt Cap: ₹18.29 Cr · Price: 0.37 · P/E: -0.02 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **FELDVR** — Future Enterprises Limited · Mkt Cap: ₹95.90 Cr · Price: 1.94 · P/E: -0.09 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **SEYAIND** — Seya Industries Limited · Mkt Cap: ₹33.08 Cr · Price: 12.45 · P/E: -11.53 · PEG: -0.39 · Fwd P/E: - · Δ P/E: -\n- **AGSTRA** — AGS Transact Technologies Limited · Mkt Cap: ₹24.40 Cr · Price: 2.01 · P/E: -0.30 · PEG: -0.21 · Fwd P/E: - · Δ P/E: -\n- **FILATFASH** — Filatex Fashions Limited · Mkt Cap: ₹141.68 Cr · Price: 0.17 · P/E: 56.67 · Fwd P/E: 113.34 · Δ P/E: Δ -56.67 · ROCE %: 0.17%\n- **GENSOL** — Gensol Engineering Limited · Mkt Cap: ₹34.24 Cr · Price: 9.04 · P/E: 0.57 · PEG: 0.0 · Fwd P/E: 0.28 · Δ P/E: Δ 0.29\n\n**Low EV/EBITDA**\n- **INDIANCARD** — The Indian Card Clothing Company Limited · Mkt Cap: ₹105.53 Cr · Price: 177.63 · P/E: 28.38 · PEG: 54.58 · Fwd P/E: 56.76 · Δ P/E: Δ -28.38\n- **RAJESHEXPO** — Rajesh Exports Limited · Mkt Cap: ₹1,179.27 Cr · Price: 39.94 · P/E: 10.48 · Fwd P/E: 0.80 · Δ P/E: Δ 9.68 · ROCE %: 1.86%\n- **BCG** — Brightcom Group Limited · Mkt Cap: ₹1,659.22 Cr · Price: 8.22 · P/E: 1.72 · Fwd P/E: 1.27 · Δ P/E: Δ 0.45 · ROCE %: 13.53%\n- **STLSTRINF** — Steel Strips Infrastructures Limited · Mkt Cap: ₹17.88 Cr · Price: 20.69 · P/E: -1.34 · Fwd P/E: - · Δ P/E: - · ROCE %: -5.13%\n- **MANAKSIA** — Manaksia Limited · Mkt Cap: ₹362.47 Cr · Price: 55.31 · P/E: 6.92 · Fwd P/E: 7.40 · Δ P/E: Δ -0.48 · ROCE %: 9.55%\n- **STARPAPER** — Star Paper Mills Limited · Mkt Cap: ₹228.41 Cr · Price: 146.34 · P/E: 6.98 · Fwd P/E: 3.48 · Δ P/E: Δ 3.50 · ROCE %: 4.45%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Near 52-week low**\n- **AAKASH** — Aakash Exploration Services Limited · Mkt Cap: ₹71.28 Cr · Price: 7.04 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 9.56%\n- **ABCIND** — ABC Industries India Limited · Mkt Cap: ₹344.94 Cr · Price: 157.05 · P/E: 21.43 · PEG: 0.24 · Fwd P/E: 13.79 · Δ P/E: Δ 7.64\n- **ABCOTS** — A B Cotspin India Limited · Mkt Cap: ₹356.51 Cr · Price: 162.32 · P/E: 25.32 · PEG: 0.28 · Fwd P/E: 20.84 · Δ P/E: Δ 4.48\n- **AFSL** — Abans Financial Services Limited · Mkt Cap: ₹1,018.24 Cr · Price: 201.00 · P/E: 9.67 · PEG: 0.67 · Fwd P/E: 9.98 · Δ P/E: Δ -0.31\n- **AGASTYAEN** — Agastya Energy and Infrastructure Limited · Mkt Cap: ₹95.60 Cr · Price: 36.91 · P/E: -6.04 · Fwd P/E: - · Δ P/E: - · ROCE %: -15.69%\n- **ANNAPURNA** — Annapurna Swadisht Limited · Mkt Cap: ₹214.97 Cr · Price: 98.52 · P/E: 6.73 · PEG: 0.11 · Fwd P/E: 4.77 · Δ P/E: Δ 1.96\n\n**Low P/E (value)**\n- **SUPREMEINF** — Supreme Infrastructure India Limited · Mkt Cap: ₹517.06 Cr · Price: 53.03 · P/E: 0.02 · PEG: 0.0 · Fwd P/E: 0.01 · Δ P/E: Δ 0.01\n- **GAYAPROJ** — Gayatri Projects Limited · Mkt Cap: ₹316.18 Cr · Price: 16.89 · P/E: 0.15 · PEG: 0.0 · Fwd P/E: 0.07 · Δ P/E: Δ 0.08\n- **GTL** — GTL Limited · Mkt Cap: ₹100.98 Cr · Price: 6.42 · P/E: 0.17 · PEG: 0.0 · Fwd P/E: 0.09 · Δ P/E: Δ 0.08\n- **MBECL** — McNally Bharat Engineering Company Limited · Mkt Cap: ₹1,155.33 Cr · Price: 346.60 · P/E: 0.31 · PEG: 0.0 · Fwd P/E: 0.17 · Δ P/E: Δ 0.14\n- **VISACHROME** — VISA Chrome Limited · Mkt Cap: ₹391.49 Cr · Price: 30.28 · P/E: 0.35 · Fwd P/E: 0.41 · Δ P/E: Δ -0.06 · ROCE %: -\n- **KIRIINDUS** — Kiri Industries Limited · Mkt Cap: ₹2,872.68 Cr · Price: 478.60 · P/E: 0.53 · PEG: 0.0 · Fwd P/E: 0.27 · Δ P/E: Δ 0.26\n\n**Low P/B**\n- **FEL** — Future Enterprises Limited · Mkt Cap: ₹18.29 Cr · Price: 0.37 · P/E: -0.02 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **FELDVR** — Future Enterprises Limited · Mkt Cap: ₹95.90 Cr · Price: 1.94 · P/E: -0.09 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **SEYAIND** — Seya Industries Limited · Mkt Cap: ₹33.08 Cr · Price: 12.45 · P/E: -11.53 · PEG: -0.39 · Fwd P/E: - · Δ P/E: -\n- **AGSTRA** — AGS Transact Technologies Limited · Mkt Cap: ₹24.40 Cr · Price: 2.01 · P/E: -0.30 · PEG: -0.21 · Fwd P/E: - · Δ P/E: -\n- **FILATFASH** — Filatex Fashions Limited · Mkt Cap: ₹141.68 Cr · Price: 0.17 · P/E: 56.67 · Fwd P/E: 113.34 · Δ P/E: Δ -56.67 · ROCE %: 0.17%\n- **GENSOL** — Gensol Engineering Limited · Mkt Cap: ₹34.24 Cr · Price: 9.04 · P/E: 0.57 · PEG: 0.0 · Fwd P/E: 0.28 · Δ P/E: Δ 0.29\n\n**Low EV/EBITDA**\n- **INDIANCARD** — The Indian Card Clothing Company Limited · Mkt Cap: ₹105.53 Cr · Price: 177.63 · P/E: 28.38 · PEG: 54.58 · Fwd P/E: 56.76 · Δ P/E: Δ -28.38\n- **RAJESHEXPO** — Rajesh Exports Limited · Mkt Cap: ₹1,179.27 Cr · Price: 39.94 · P/E: 10.48 · Fwd P/E: 0.80 · Δ P/E: Δ 9.68 · ROCE %: 1.86%\n- **BCG** — Brightcom Group Limited · Mkt Cap: ₹1,659.22 Cr · Price: 8.22 · P/E: 1.72 · Fwd P/E: 1.27 · Δ P/E: Δ 0.45 · ROCE %: 13.53%\n- **STLSTRINF** — Steel Strips Infrastructures Limited · Mkt Cap: ₹17.88 Cr · Price: 20.69 · P/E: -1.34 · Fwd P/E: - · Δ P/E: - · ROCE %: -5.13%\n- **MANAKSIA** — Manaksia Limited · Mkt Cap: ₹362.47 Cr · Price: 55.31 · P/E: 6.92 · Fwd P/E: 7.40 · Δ P/E: Δ -0.48 · ROCE %: 9.55%\n- **STARPAPER** — Star Paper Mills Limited · Mkt Cap: ₹228.41 Cr · Price: 146.34 · P/E: 6.98 · Fwd P/E: 3.48 · Δ P/E: Δ 3.50 · ROCE %: 4.45%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "Near 52-week low",
@@ -492,7 +484,7 @@
         "momentum",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Small caps**\n- **RAJVIR** — Rajvir Industries Limited · Mkt Cap: ₹2.43 Cr · Price: 4.94 · P/E: -0.09 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **CMICABLES** — CMI Limited · Mkt Cap: ₹3.22 Cr · Price: 2.01 · P/E: -2.83 · PEG: -0.09 · Fwd P/E: - · Δ P/E: -\n- **ORTEL** — Ortel Communications Limited · Mkt Cap: ₹4.29 Cr · Price: 1.30 · P/E: -0.14 · Fwd P/E: 0.18 · Δ P/E: Δ -0.32 · ROCE %: -\n- **SETUINFRA** — Setubandhan Infrastructure Limited · Mkt Cap: ₹4.64 Cr · Price: 0.36 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 0.76%\n- **BGLOBAL** — Bharatiya Global Infomedia Limited · Mkt Cap: ₹5.18 Cr · Price: 3.27 · P/E: 1.87 · PEG: 0.03 · Fwd P/E: 1.08 · Δ P/E: Δ 0.79\n- **SHANTI** — Shanti Overseas (India) Limited · Mkt Cap: ₹6.29 Cr · Price: 5.66 · P/E: -0.84 · Fwd P/E: - · Δ P/E: - · ROCE %: -27.05%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Small caps**\n- **RAJVIR** — Rajvir Industries Limited · Mkt Cap: ₹1.97 Cr · Price: 4.94 · P/E: -0.09 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **CMICABLES** — CMI Limited · Mkt Cap: ₹3.22 Cr · Price: 2.01 · P/E: -2.83 · PEG: -0.09 · Fwd P/E: - · Δ P/E: -\n- **ORTEL** — Ortel Communications Limited · Mkt Cap: ₹4.29 Cr · Price: 1.30 · P/E: -0.14 · Fwd P/E: 0.18 · Δ P/E: Δ -0.32 · ROCE %: -\n- **SETUINFRA** — Setubandhan Infrastructure Limited · Mkt Cap: ₹4.52 Cr · Price: 0.36 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 0.76%\n- **LAKPRE** — Lakshmi Precision Screws Limited · Mkt Cap: ₹4.70 Cr · Price: 4.30 · P/E: -0.33 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BGLOBAL** — Bharatiya Global Infomedia Limited · Mkt Cap: ₹5.18 Cr · Price: 3.27 · P/E: 1.87 · PEG: 0.03 · Fwd P/E: 1.08 · Δ P/E: Δ 0.79\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "Small caps",
