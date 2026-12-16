@@ -1,5 +1,5 @@
 {
-  "_fetched_at": "2026-12-15T00:33:21.848865+00:00",
+  "_fetched_at": "2026-12-16T00:30:50.452146+00:00",
   "FEDFUNDS": {
     "id": "FEDFUNDS",
     "label": "Fed Funds Rate",
@@ -27,14 +27,14 @@
   "PPIFIS": {
     "id": "PPIFIS",
     "label": "PPI (Final Demand)",
-    "value": 160.254,
-    "prev": 159.699,
-    "change": 0.55,
-    "change_pct": 0.35,
-    "date": "2026-10-01",
+    "value": 159.731,
+    "prev": 159.931,
+    "change": -0.2,
+    "change_pct": -0.13,
+    "date": "2026-11-01",
     "unit": "Index",
     "freq": "monthly",
-    "next_release": "2026-12-15"
+    "next_release": "2027-01-15"
   },
   "GDP": {
     "id": "GDP",
