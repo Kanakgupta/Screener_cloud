@@ -1,5 +1,5 @@
 {
-  "_fetched_at": "2026-12-16T00:30:50.452146+00:00",
+  "_fetched_at": "2026-12-17T00:27:37.764991+00:00",
   "FEDFUNDS": {
     "id": "FEDFUNDS",
     "label": "Fed Funds Rate",
@@ -87,13 +87,13 @@
   "INDPRO": {
     "id": "INDPRO",
     "label": "Industrial Production",
-    "value": 102.2421,
-    "prev": 102.6785,
-    "change": -0.44,
-    "change_pct": -0.43,
-    "date": "2026-10-01",
+    "value": 102.2902,
+    "prev": 102.4152,
+    "change": -0.12,
+    "change_pct": -0.12,
+    "date": "2026-11-01",
     "unit": "Index",
     "freq": "monthly",
-    "next_release": "2026-12-15"
+    "next_release": "2027-01-15"
   }
 }
