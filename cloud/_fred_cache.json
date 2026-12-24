@@ -1,5 +1,5 @@
 {
-  "_fetched_at": "2026-12-23T00:27:13.510241+00:00",
+  "_fetched_at": "2026-12-24T00:30:11.334687+00:00",
   "FEDFUNDS": {
     "id": "FEDFUNDS",
     "label": "Fed Funds Rate",
@@ -39,10 +39,10 @@
   "GDP": {
     "id": "GDP",
     "label": "GDP (Nominal)",
-    "value": 33056.203,
+    "value": 33067.806,
     "prev": 32563.03,
-    "change": 493.17,
-    "change_pct": 1.51,
+    "change": 504.78,
+    "change_pct": 1.55,
     "date": "2026-07-01",
     "unit": "B USD",
     "freq": "quarterly",
