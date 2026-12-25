@@ -1,6 +1,6 @@
 {
   "region": "usa",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "top": [
     "buy-today",
     "reversal",
@@ -29,7 +29,7 @@
         "reversal",
         "undervalued"
       ],
-      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **ECO**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High dividend\n- **WIMI**\n  Setup: 3-month momentum, Multi-EMA breakout\n  Also strong on: Low P/E (value), Low P/B\n- **MU**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High earnings growth\n- **OMEX**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High ROE, Low EV/EBITDA\n- **RLYB**\n  Setup: High momentum, 3-month momentum\n  Also strong on: Low P/E (value), Low EV/EBITDA\n- **IPSC**\n  Setup: Top YTD, Multi-EMA breakout\n  Also strong on: High revenue growth\n- **JOB**\n  Setup: High momentum, Top YTD, Multi-EMA breakout\n- **CYPH**\n  Setup: Top YTD\n  Also strong on: High ROE, Low debt\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
+      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **MU**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High earnings growth\n- **OMEX**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High ROE, Low EV/EBITDA\n- **ECO**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High dividend\n- **KXIN**\n  Setup: High momentum, 3-month momentum\n  Also strong on: High revenue growth, Low P/E (value)\n- **MAAS**\n  Setup: High momentum, Top YTD, Golden cross\n  Also strong on: High revenue growth\n- **CURI**\n  Setup: Multi-EMA breakout\n  Also strong on: High earnings growth, High dividend\n- **WIMI**\n  Setup: 3-month momentum\n  Also strong on: Low P/E (value), Low P/B\n- **CYPH**\n  Setup: Top YTD\n  Also strong on: High ROE, Low debt\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
       "sources": [
         {
           "title": "Top YTD",
@@ -40,36 +40,24 @@
           "url": "/usa/screens/high-roe.html"
         },
         {
-          "title": "High earnings growth",
-          "url": "/usa/screens/high-earnings-growth.html"
+          "title": "High free cash flow",
+          "url": "/usa/screens/high-fcf.html"
         },
         {
-          "title": "High dividend",
-          "url": "/usa/screens/high-dividend.html"
+          "title": "High earnings growth",
+          "url": "/usa/screens/high-earnings-growth.html"
         },
         {
           "title": "3-month momentum",
           "url": "/usa/screens/momentum-3m.html"
         },
         {
-          "title": "Multi-EMA breakout",
-          "url": "/usa/screens/ema-multi-up-5d.html"
-        },
-        {
-          "title": "Low P/E (value)",
-          "url": "/usa/screens/low-pe.html"
-        },
-        {
-          "title": "Low P/B",
-          "url": "/usa/screens/low-pb.html"
-        },
-        {
-          "title": "High free cash flow",
-          "url": "/usa/screens/high-fcf.html"
-        },
-        {
           "title": "Low EV/EBITDA",
           "url": "/usa/screens/low-ev-ebitda.html"
+        },
+        {
+          "title": "High dividend",
+          "url": "/usa/screens/high-dividend.html"
         },
         {
           "title": "High momentum",
@@ -78,6 +66,22 @@
         {
           "title": "High revenue growth",
           "url": "/usa/screens/high-rev-growth.html"
+        },
+        {
+          "title": "Low P/E (value)",
+          "url": "/usa/screens/low-pe.html"
+        },
+        {
+          "title": "Golden cross",
+          "url": "/usa/screens/golden-cross.html"
+        },
+        {
+          "title": "Multi-EMA breakout",
+          "url": "/usa/screens/ema-multi-up-5d.html"
+        },
+        {
+          "title": "Low P/B",
+          "url": "/usa/screens/low-pb.html"
         },
         {
           "title": "Low debt",
@@ -100,7 +104,7 @@
         "breakout",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**RSI oversold**\n- **NCL** — NCL · Mkt Cap: - · Price: 0.00 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -87.64%\n- **DAVI** — DAVI · Mkt Cap: $6.25M · Price: 0.25 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **NHIC** — NHIC · Mkt Cap: $180.62M · Price: 8.64 · P/E: 43.20 · Fwd P/E: - · Δ P/E: - · ROCE %: -1.00%\n- **ZOAR** — ZOAR · Mkt Cap: - · Price: 2.21 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIII** — BIII · Mkt Cap: $139.03M · Price: 6.70 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIO-B** — Bio-Rad Laboratories, Inc. · Mkt Cap: $1.83B · Price: 361.53 · P/E: 9.60 · PEG: 0.72 · Fwd P/E: 8.09 · Δ P/E: Δ 1.51\n\n**Near 52-week low**\n- **AVZO** — Avenzo Therapeutics, Inc. · Mkt Cap: $695.26M · Price: 6.67 · P/E: -4.76 · Fwd P/E: - · Δ P/E: - · ROCE %: -80.26%\n- **RLYB** — Rallybio Corporation · Mkt Cap: $20.82M · Price: 6.94 · P/E: 0.75 · Fwd P/E: -1.29 · Δ P/E: Δ 2.04 · ROCE %: -56.97%\n- **PARA** — Parabolic Technologies, Inc. · Mkt Cap: $1.53M · Price: 2.25 · P/E: 0.00 · Fwd P/E: -0.00 · Δ P/E: Δ 0.00 · ROCE %: -14.42%\n- **ABTS** — Abits Group Inc. · Mkt Cap: $2.03M · Price: 0.57 · P/E: -0.31 · PEG: -0.01 · Fwd P/E: - · Δ P/E: -\n- **ACIU** — AC Immune SA · Mkt Cap: $172.01M · Price: 1.73 · P/E: -3.93 · Fwd P/E: 2.52 · Δ P/E: Δ -6.45 · ROCE %: -115.62%\n- **ADBT** — Advasa Holdings, Inc. · Mkt Cap: $38.84M · Price: 0.08 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 5.80%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**RSI oversold**\n- **NCL** — NCL · Mkt Cap: - · Price: 0.00 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -87.64%\n- **DAVI** — DAVI · Mkt Cap: $5.75M · Price: 0.23 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **NHIC** — NHIC · Mkt Cap: $180.62M · Price: 8.64 · P/E: 43.20 · Fwd P/E: - · Δ P/E: - · ROCE %: -1.00%\n- **NTH** — NTH · Mkt Cap: - · Price: 3.23 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIII** — BIII · Mkt Cap: $130.52M · Price: 6.29 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIO-B** — Bio-Rad Laboratories, Inc. · Mkt Cap: $1.83B · Price: 361.53 · P/E: 9.60 · PEG: 0.72 · Fwd P/E: 8.09 · Δ P/E: Δ 1.51\n\n**Near 52-week low**\n- **AVZO** — Avenzo Therapeutics, Inc. · Mkt Cap: $706.72M · Price: 6.78 · P/E: -4.84 · Fwd P/E: - · Δ P/E: - · ROCE %: -80.26%\n- **RLYB** — Rallybio Corporation · Mkt Cap: $20.01M · Price: 6.67 · P/E: 0.72 · Fwd P/E: -1.24 · Δ P/E: Δ 1.96 · ROCE %: -56.97%\n- **PARA** — Parabolic Technologies, Inc. · Mkt Cap: $1.46M · Price: 2.14 · P/E: 0.00 · Fwd P/E: -0.00 · Δ P/E: Δ 0.00 · ROCE %: -14.42%\n- **ADBT** — Advasa Holdings, Inc. · Mkt Cap: $29.13M · Price: 0.06 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 5.80%\n- **AGRZ** — AGRZ · Mkt Cap: $1.08M · Price: 0.99 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 34.46%\n- **AGXI** — Ace Green Holdings, Inc. · Mkt Cap: $197.14M · Price: 6.05 · P/E: -55.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 15.77%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "RSI oversold",
@@ -127,15 +131,11 @@
         "buy-today",
         "reversal"
       ],
-      "answer": "Here are today's genuine breakouts from HeRAI's screeners, grouped by pattern and filtered to only medium/high-conviction names (strong momentum, growing earnings, sane valuation — weak or loss-making breakouts are dropped):\n\n**New 52-week-high breakout** — price breaking to fresh 52-week highs — the most literal, 'absolute' breakout:\n- **FTNT** — Fortinet, Inc.  \n  $199.41 · High conviction · 1Y +151%, earnings growing, ROCE 39%\n- **CRCT** — Cricut, Inc.  \n  $10.62 · High conviction · 1Y +96%, earnings growing, ROCE 27%\n- **COKE** — Coca-Cola Consolidated, Inc.  \n  $223.70 · High conviction · 1Y +96%, earnings growing, ROCE 30%\n- **ANET** — Arista Networks, Inc.  \n  $231.83 · High conviction · 1Y +68%, earnings growing, ROCE 27%\n- **CPA** — Copa Holdings, S.A.  \n  $159.52 · High conviction · 1Y +41%, earnings growing, ROCE 16%\n- **MGRT** — MGRT  \n  $171.25 · Medium conviction · 1Y +1722%, earnings growing\n\n**Golden-cross breakout** — 50-DMA crossing above the 200-DMA — a fresh long-term trend breakout:\n- **UI** — Ubiquiti Inc.  \n  $840.35 · Medium conviction · 1Y +74%, ROCE 111%\n\n**Multi-EMA stacked breakout** — short-, medium- and long-term EMAs newly stacked bullishly:\n- **JLHL** — JLHL  \n  $12.08 · High conviction · 1Y +227%, earnings growing, ROCE 44%\n- **ILMN** — Illumina, Inc.  \n  $231.91 · High conviction · 1Y +129%, earnings growing, ROCE 16%\n- **NTAP** — NetApp, Inc.  \n  $202.83 · High conviction · 1Y +89%, earnings growing, ROCE 25%\n- **MYRG** — MYR Group Inc.  \n  $317.41 · High conviction · 1Y +70%, earnings growing, ROCE 20%\n- **TAYD** — Taylor Devices, Inc.  \n  $58.93 · High conviction · 1Y +38%, earnings growing, ROCE 16%\n- **MEDP** — Medpace Holdings, Inc.  \n  $640.95 · High conviction · 1Y +37%, earnings growing, ROCE 85%\n\n'Absolute' breakouts (new 52-week highs) are listed first. This is a research shortlist, not a buy/sell call — confirm volume and your own risk levels on the chart before acting.",
+      "answer": "Here are today's genuine breakouts from HeRAI's screeners, grouped by pattern and filtered to only medium/high-conviction names (strong momentum, growing earnings, sane valuation — weak or loss-making breakouts are dropped):\n\n**New 52-week-high breakout** — price breaking to fresh 52-week highs — the most literal, 'absolute' breakout:\n- **FTNT** — Fortinet, Inc.  \n  $202.14 · High conviction · 1Y +155%, earnings growing, ROCE 39%\n- **COKE** — Coca-Cola Consolidated, Inc.  \n  $226.66 · High conviction · 1Y +98%, earnings growing, ROCE 30%\n- **CRCT** — Cricut, Inc.  \n  $10.60 · High conviction · 1Y +96%, earnings growing, ROCE 27%\n- **ANET** — Arista Networks, Inc.  \n  $234.54 · High conviction · 1Y +70%, earnings growing, ROCE 27%\n- **CPAY** — Corpay, Inc.  \n  $470.85 · High conviction · 1Y +49%, earnings growing, ROCE 16%\n- **CLMB** — Climb Global Solutions, Inc.  \n  $47.35 · High conviction · 1Y +48%, earnings growing, ROCE 24%\n\n**Multi-EMA stacked breakout** — short-, medium- and long-term EMAs newly stacked bullishly:\n- **JLHL** — JLHL  \n  $12.30 · High conviction · 1Y +183%, earnings growing, ROCE 44%\n- **ILMN** — Illumina, Inc.  \n  $232.75 · High conviction · 1Y +130%, earnings growing, ROCE 16%\n- **NTAP** — NetApp, Inc.  \n  $206.18 · High conviction · 1Y +92%, earnings growing, ROCE 25%\n- **MYRG** — MYR Group Inc.  \n  $321.28 · High conviction · 1Y +72%, earnings growing, ROCE 20%\n- **TAYD** — Taylor Devices, Inc.  \n  $59.83 · High conviction · 1Y +40%, earnings growing, ROCE 16%\n- **MEDP** — Medpace Holdings, Inc.  \n  $650.90 · High conviction · 1Y +39%, earnings growing, ROCE 85%\n\n'Absolute' breakouts (new 52-week highs) are listed first. This is a research shortlist, not a buy/sell call — confirm volume and your own risk levels on the chart before acting.",
       "sources": [
         {
           "title": "New 52-week-high breakout",
           "url": "/usa/screens/near-52w-high.html"
-        },
-        {
-          "title": "Golden-cross breakout",
-          "url": "/usa/screens/golden-cross.html"
         },
         {
           "title": "Multi-EMA stacked breakout",
@@ -196,7 +196,7 @@
         "momentum",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**AI stocks**\n- **MSFT** — Microsoft Corporation · Mkt Cap: $3.42T · Price: 460.21 · P/E: 24.02 · PEG: 2.02 · Fwd P/E: 19.01 · Δ P/E: Δ 5.01\n- **NVDA** — NVIDIA Corporation · Mkt Cap: $3.40T · Price: 140.81 · P/E: 15.01 · PEG: 0.47 · Fwd P/E: 8.48 · Δ P/E: Δ 6.53\n- **AMZN** — Amazon.com, Inc. · Mkt Cap: $2.95T · Price: 273.24 · P/E: 22.09 · PEG: 0.68 · Fwd P/E: 25.01 · Δ P/E: Δ -2.92\n- **AVGO** — Broadcom Inc. · Mkt Cap: $1.91T · Price: 399.65 · P/E: 51.04 · PEG: 0.94 · Fwd P/E: 20.59 · Δ P/E: Δ 30.45\n- **TSM** — Taiwan Semiconductor Manufacturing Company Limited · Mkt Cap: $1.81T · Price: 349.85 · P/E: 21.96 · PEG: 1.12 · Fwd P/E: 14.94 · Δ P/E: Δ 7.02\n- **GOOGL** — Alphabet Inc. · Mkt Cap: $1.70T · Price: 289.42 · P/E: 15.11 · PEG: 0.7 · Fwd P/E: 18.92 · Δ P/E: Δ -3.81\n\n**Semiconductors**\n- **NVDA** — NVIDIA Corporation · Mkt Cap: $3.40T · Price: 140.81 · P/E: 15.01 · PEG: 0.47 · Fwd P/E: 8.48 · Δ P/E: Δ 6.53\n- **AVGO** — Broadcom Inc. · Mkt Cap: $1.91T · Price: 399.65 · P/E: 51.04 · PEG: 0.94 · Fwd P/E: 20.59 · Δ P/E: Δ 30.45\n- **TSM** — Taiwan Semiconductor Manufacturing Company Limited · Mkt Cap: $1.81T · Price: 349.85 · P/E: 21.96 · PEG: 1.12 · Fwd P/E: 14.94 · Δ P/E: Δ 7.02\n- **MU** — Micron Technology, Inc. · Mkt Cap: $875.07B · Price: 771.03 · P/E: 9.64 · PEG: 0.14 · Fwd P/E: 3.76 · Δ P/E: Δ 5.88\n- **AMD** — Advanced Micro Devices, Inc. · Mkt Cap: $807.04B · Price: 487.62 · P/E: 104.19 · PEG: 1.57 · Fwd P/E: 27.65 · Δ P/E: Δ 76.54\n- **ASML** — ASML Holding N.V. · Mkt Cap: $526.10B · Price: 1,365.01 · P/E: 33.59 · PEG: 1.72 · Fwd P/E: 21.53 · Δ P/E: Δ 12.06\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**AI stocks**\n- **MSFT** — Microsoft Corporation · Mkt Cap: $3.47T · Price: 466.63 · P/E: 24.35 · PEG: 2.05 · Fwd P/E: 19.28 · Δ P/E: Δ 5.07\n- **NVDA** — NVIDIA Corporation · Mkt Cap: $3.42T · Price: 141.83 · P/E: 15.12 · PEG: 0.47 · Fwd P/E: 8.54 · Δ P/E: Δ 6.58\n- **AMZN** — Amazon.com, Inc. · Mkt Cap: $2.97T · Price: 274.21 · P/E: 22.17 · PEG: 0.68 · Fwd P/E: 25.10 · Δ P/E: Δ -2.93\n- **AVGO** — Broadcom Inc. · Mkt Cap: $1.90T · Price: 398.38 · P/E: 50.88 · PEG: 0.94 · Fwd P/E: 20.52 · Δ P/E: Δ 30.36\n- **TSM** — Taiwan Semiconductor Manufacturing Company Limited · Mkt Cap: $1.81T · Price: 348.11 · P/E: 21.85 · PEG: 1.12 · Fwd P/E: 14.87 · Δ P/E: Δ 6.98\n- **GOOGL** — Alphabet Inc. · Mkt Cap: $1.72T · Price: 292.91 · P/E: 15.30 · PEG: 0.71 · Fwd P/E: 19.15 · Δ P/E: Δ -3.85\n\n**Semiconductors**\n- **NVDA** — NVIDIA Corporation · Mkt Cap: $3.42T · Price: 141.83 · P/E: 15.12 · PEG: 0.47 · Fwd P/E: 8.54 · Δ P/E: Δ 6.58\n- **AVGO** — Broadcom Inc. · Mkt Cap: $1.90T · Price: 398.38 · P/E: 50.88 · PEG: 0.94 · Fwd P/E: 20.52 · Δ P/E: Δ 30.36\n- **TSM** — Taiwan Semiconductor Manufacturing Company Limited · Mkt Cap: $1.81T · Price: 348.11 · P/E: 21.85 · PEG: 1.12 · Fwd P/E: 14.87 · Δ P/E: Δ 6.98\n- **MU** — Micron Technology, Inc. · Mkt Cap: $862.77B · Price: 760.19 · P/E: 9.50 · PEG: 0.13 · Fwd P/E: 3.71 · Δ P/E: Δ 5.79\n- **AMD** — Advanced Micro Devices, Inc. · Mkt Cap: $796.25B · Price: 481.10 · P/E: 102.80 · PEG: 1.55 · Fwd P/E: 27.28 · Δ P/E: Δ 75.52\n- **ASML** — ASML Holding N.V. · Mkt Cap: $518.21B · Price: 1,344.54 · P/E: 33.08 · PEG: 1.69 · Fwd P/E: 21.21 · Δ P/E: Δ 11.87\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "AI stocks",
@@ -223,7 +223,7 @@
         "dividend",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Low P/E (value)**\n- **AIFU** — AIFU · Mkt Cap: $8.87M · Price: 13.20 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -\n- **AUUD** — Auddia Inc. · Mkt Cap: $298.43K · Price: 0.60 · P/E: 0.01 · Fwd P/E: -0.32 · Δ P/E: Δ 0.33 · ROCE %: -\n- **AVX** — Avax One Technology Ltd. · Mkt Cap: $32.05M · Price: 3.38 · P/E: 0.01 · Fwd P/E: 0.01 · Δ P/E: Δ 0.00 · ROCE %: -11.59%\n- **BNC** — BNB Standard Corporation · Mkt Cap: $149.25M · Price: 3.06 · P/E: 0.01 · Fwd P/E: 0.65 · Δ P/E: Δ -0.64 · ROCE %: -48.47%\n- **BON** — BON · Mkt Cap: $8.94M · Price: 1.10 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -2.69%\n- **CETX** — Cemtrex, Inc. · Mkt Cap: $2.86M · Price: 1.66 · P/E: 0.01 · Fwd P/E: 3.02 · Δ P/E: Δ -3.01 · ROCE %: 2.13%\n\n**Low P/B**\n- **NIVF** — NewGenIvf Group Limited · Mkt Cap: $525.87K · Price: 0.01 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: 0.00 · Δ P/E: Δ -0.00\n- **RUBI** — Rubico Inc. · Mkt Cap: $1.46M · Price: 0.93 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 9.99%\n- **VIVK** — Vivakor, Inc. · Mkt Cap: $7.40M · Price: 0.72 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -44.75%\n- **YYAI** — AiRWA Inc. · Mkt Cap: $3.34M · Price: 0.73 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: - · Δ P/E: -\n- **ENLV** — Enlivex Ltd. · Mkt Cap: $573.69K · Price: 0.30 · P/E: 0.00 · Fwd P/E: -0.38 · Δ P/E: Δ 0.38 · ROCE %: -0.65%\n- **VWAV** — VisionWave Holdings, Inc. · Mkt Cap: $25.28M · Price: 1.18 · P/E: 0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 57.15%\n\n**Low EV/EBITDA**\n- **CLIR** — ClearSign Technologies Corporation · Mkt Cap: $13.41M · Price: 1.97 · P/E: -0.20 · Fwd P/E: -3.75 · Δ P/E: Δ 3.55 · ROCE %: -69.51%\n- **ALP** — Alpha Compute Corp · Mkt Cap: $3.16M · Price: 2.04 · P/E: -0.01 · Fwd P/E: -12.00 · Δ P/E: Δ 11.99 · ROCE %: -\n- **CRIS** — Curis, Inc. · Mkt Cap: $7.51M · Price: 0.79 · P/E: 0.05 · Fwd P/E: -0.22 · Δ P/E: Δ 0.27 · ROCE %: -96.99%\n- **AQMS** — Aqua Metals, Inc. · Mkt Cap: $1.44M · Price: 0.40 · P/E: -0.40 · Fwd P/E: -0.25 · Δ P/E: Δ -0.15 · ROCE %: -\n- **GNLN** — Greenlane Holdings, Inc. · Mkt Cap: $1.12M · Price: 1.04 · P/E: 0.02 · Fwd P/E: -0.19 · Δ P/E: Δ 0.21 · ROCE %: -80.10%\n- **AVTX** — Avalo Therapeutics, Inc. · Mkt Cap: $430.20M · Price: 7.44 · P/E: -3.29 · Fwd P/E: -2.84 · Δ P/E: Δ -0.45 · ROCE %: -70.45%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Low P/E (value)**\n- **AIFU** — AIFU · Mkt Cap: $8.69M · Price: 12.94 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -\n- **AUUD** — Auddia Inc. · Mkt Cap: $278.53K · Price: 0.56 · P/E: 0.01 · Fwd P/E: -0.29 · Δ P/E: Δ 0.30 · ROCE %: -\n- **AVX** — Avax One Technology Ltd. · Mkt Cap: $30.81M · Price: 3.25 · P/E: 0.01 · Fwd P/E: 0.01 · Δ P/E: Δ 0.00 · ROCE %: -11.59%\n- **BNC** — BNB Standard Corporation · Mkt Cap: $144.37M · Price: 2.96 · P/E: 0.01 · Fwd P/E: 0.63 · Δ P/E: Δ -0.62 · ROCE %: -48.47%\n- **BON** — BON · Mkt Cap: $8.70M · Price: 1.07 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -2.28%\n- **CETX** — Cemtrex, Inc. · Mkt Cap: $2.93M · Price: 1.70 · P/E: 0.01 · Fwd P/E: 3.09 · Δ P/E: Δ -3.08 · ROCE %: 2.13%\n\n**Low P/B**\n- **NIVF** — NewGenIvf Group Limited · Mkt Cap: $525.87K · Price: 0.01 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: 0.00 · Δ P/E: Δ -0.00\n- **RUBI** — Rubico Inc. · Mkt Cap: $1.23M · Price: 0.78 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 9.99%\n- **VIVK** — Vivakor, Inc. · Mkt Cap: $6.78M · Price: 0.66 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -44.75%\n- **YYAI** — AiRWA Inc. · Mkt Cap: $3.44M · Price: 0.75 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: - · Δ P/E: -\n- **ENLV** — Enlivex Ltd. · Mkt Cap: $535.45K · Price: 0.28 · P/E: 0.00 · Fwd P/E: -0.36 · Δ P/E: Δ 0.36 · ROCE %: -0.65%\n- **VWAV** — VisionWave Holdings, Inc. · Mkt Cap: $25.06M · Price: 1.17 · P/E: 0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 57.15%\n\n**Low EV/EBITDA**\n- **CLIR** — ClearSign Technologies Corporation · Mkt Cap: $13.62M · Price: 2.00 · P/E: -0.21 · Fwd P/E: -3.81 · Δ P/E: Δ 3.60 · ROCE %: -69.51%\n- **ALP** — Alpha Compute Corp · Mkt Cap: $3.13M · Price: 2.02 · P/E: -0.01 · Fwd P/E: -11.88 · Δ P/E: Δ 11.87 · ROCE %: -\n- **CRIS** — Curis, Inc. · Mkt Cap: $5.61M · Price: 0.59 · P/E: 0.04 · Fwd P/E: -0.16 · Δ P/E: Δ 0.20 · ROCE %: -96.99%\n- **AQMS** — Aqua Metals, Inc. · Mkt Cap: $1.48M · Price: 0.41 · P/E: -0.41 · Fwd P/E: -0.26 · Δ P/E: Δ -0.15 · ROCE %: -\n- **GNLN** — Greenlane Holdings, Inc. · Mkt Cap: $1.05M · Price: 0.98 · P/E: 0.02 · Fwd P/E: -0.18 · Δ P/E: Δ 0.20 · ROCE %: -80.10%\n- **AVTX** — Avalo Therapeutics, Inc. · Mkt Cap: $426.16M · Price: 7.37 · P/E: -3.26 · Fwd P/E: -2.82 · Δ P/E: Δ -0.44 · ROCE %: -70.45%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "Low P/E (value)",
@@ -254,7 +254,7 @@
         "dividend",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High ROE**\n- **AIIO** — AIIO · Mkt Cap: $150.69M · Price: 8.13 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 135.85%\n- **CLNN** — Clene Inc. · Mkt Cap: $66.24M · Price: 4.60 · P/E: -2.00 · Fwd P/E: -1.80 · Δ P/E: Δ -0.20 · ROCE %: -\n- **FVN** — Future Vision II Acquisition Corp. · Mkt Cap: $93.45M · Price: 16.47 · P/E: 71.61 · PEG: 0.32 · Fwd P/E: 100.15 · Δ P/E: Δ -28.54\n- **ALOV** — Aldabra 4 Liquidity Opportunity Vehicle, Inc. · Mkt Cap: $303.75M · Price: 10.12 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 147.10%\n- **CHH** — Choice Hotels International, Inc. · Mkt Cap: $5.17B · Price: 116.22 · P/E: 25.83 · PEG: 3.23 · Fwd P/E: 15.19 · Δ P/E: Δ 10.64\n- **URGN** — UroGen Pharma Ltd. · Mkt Cap: $1.45B · Price: 29.51 · P/E: -22.02 · Fwd P/E: 11.82 · Δ P/E: Δ -33.84 · ROCE %: -81.06%\n\n**High margin**\n- **FOF** — FOF · Mkt Cap: $348.56M · Price: 12.55 · P/E: 5.73 · Fwd P/E: 5.51 · Δ P/E: Δ 0.22 · ROCE %: -\n- **MHD** — MHD · Mkt Cap: $516.72M · Price: 9.91 · P/E: -12.23 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **PGP** — PGP · Mkt Cap: $88.45M · Price: 7.63 · P/E: 4.99 · PEG: 0.17 · Fwd P/E: 4.24 · Δ P/E: Δ 0.75\n- **PDO** — PDO · Mkt Cap: $1.33B · Price: 11.48 · P/E: 6.31 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BOE** — BOE · Mkt Cap: $594.37M · Price: 10.69 · P/E: 5.69 · Fwd P/E: 3.46 · Δ P/E: Δ 2.23 · ROCE %: -\n- **PHK** — PHK · Mkt Cap: $731.91M · Price: 3.91 · P/E: 6.31 · PEG: 0.34 · Fwd P/E: 7.71 · Δ P/E: Δ -1.40\n\n**High free cash flow**\n- **TLK** — Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk · Mkt Cap: $11.28B · Price: 11.52 · P/E: 12.13 · Fwd P/E: 10.29 · Δ P/E: Δ 1.84 · ROCE %: 16.02%\n- **KB** — KB Financial Group Inc. · Mkt Cap: $37.19B · Price: 107.14 · P/E: 9.03 · PEG: 0.73 · Fwd P/E: 6.98 · Δ P/E: Δ 2.05\n- **BMA** — Banco Macro S.A. · Mkt Cap: $3.76B · Price: 59.88 · P/E: 12.25 · PEG: 0.27 · Fwd P/E: 5.30 · Δ P/E: Δ 6.95\n- **SKM** — SK Telecom Co., Ltd. · Mkt Cap: $11.74B · Price: 30.57 · P/E: 13.18 · Fwd P/E: 11.36 · Δ P/E: Δ 1.82 · ROCE %: 4.30%\n- **LPL** — LG Display Co., Ltd. · Mkt Cap: $2.64B · Price: 2.64 · P/E: -6.29 · Fwd P/E: 26.21 · Δ P/E: Δ -32.50 · ROCE %: 2.98%\n- **TEO** — Telecom Argentina S.A. · Mkt Cap: $1.53B · Price: 12.21 · P/E: 7.93 · Fwd P/E: 12.56 · Δ P/E: Δ -4.63 · ROCE %: 6.74%\n\n**Low debt**\n- **AEXA** — AEXA · Mkt Cap: $532.69M · Price: 10.77 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **AGNT** — AGNT, Inc · Mkt Cap: $392.02M · Price: 2.38 · P/E: -15.87 · Fwd P/E: 9.52 · Δ P/E: Δ -25.39 · ROCE %: -8.84%\n- **ANTX** — AN2 Therapeutics, Inc. · Mkt Cap: $209.83M · Price: 5.53 · P/E: -6.08 · Fwd P/E: -7.23 · Δ P/E: Δ 1.15 · ROCE %: -71.59%\n- **ATTT** — ATTT · Mkt Cap: $3.79M · Price: 3.44 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 13.68%\n- **BCV** — BCV · Mkt Cap: $118.85M · Price: 20.42 · P/E: 2.60 · PEG: 0.03 · Fwd P/E: 1.30 · Δ P/E: Δ 1.30\n- **BGY** — BGY · Mkt Cap: $463.04M · Price: 5.11 · P/E: 7.00 · Fwd P/E: 3.50 · Δ P/E: Δ 3.50 · ROCE %: -\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High ROE**\n- **AIIO** — AIIO · Mkt Cap: $132.15M · Price: 7.13 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 135.85%\n- **CLNN** — Clene Inc. · Mkt Cap: $66.24M · Price: 4.60 · P/E: -2.00 · Fwd P/E: -1.80 · Δ P/E: Δ -0.20 · ROCE %: -\n- **FVN** — Future Vision II Acquisition Corp. · Mkt Cap: $88.34M · Price: 15.57 · P/E: 67.70 · PEG: 0.3 · Fwd P/E: 94.69 · Δ P/E: Δ -26.99\n- **ALOV** — Aldabra 4 Liquidity Opportunity Vehicle, Inc. · Mkt Cap: $303.75M · Price: 10.12 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 147.10%\n- **CHH** — Choice Hotels International, Inc. · Mkt Cap: $5.21B · Price: 117.03 · P/E: 26.01 · PEG: 3.26 · Fwd P/E: 15.30 · Δ P/E: Δ 10.71\n- **URGN** — UroGen Pharma Ltd. · Mkt Cap: $1.45B · Price: 29.66 · P/E: -22.13 · Fwd P/E: 11.88 · Δ P/E: Δ -34.01 · ROCE %: -81.06%\n\n**High margin**\n- **FOF** — FOF · Mkt Cap: $349.39M · Price: 12.58 · P/E: 5.74 · Fwd P/E: 5.52 · Δ P/E: Δ 0.22 · ROCE %: -\n- **MHD** — MHD · Mkt Cap: $518.81M · Price: 9.95 · P/E: -12.28 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **PGP** — PGP · Mkt Cap: $89.49M · Price: 7.72 · P/E: 5.05 · PEG: 0.17 · Fwd P/E: 4.29 · Δ P/E: Δ 0.76\n- **PDO** — PDO · Mkt Cap: $1.34B · Price: 11.59 · P/E: 6.37 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BOE** — BOE · Mkt Cap: $595.48M · Price: 10.71 · P/E: 5.70 · PEG: 0.09 · Fwd P/E: 3.47 · Δ P/E: Δ 2.23\n- **PHK** — PHK · Mkt Cap: $741.27M · Price: 3.96 · P/E: 6.39 · PEG: 0.34 · Fwd P/E: 7.81 · Δ P/E: Δ -1.42\n\n**High free cash flow**\n- **TLK** — Perusahaan Perseroan (Persero) PT Telekomunikasi Indonesia Tbk · Mkt Cap: $11.36B · Price: 11.60 · P/E: 12.21 · Fwd P/E: 10.37 · Δ P/E: Δ 1.84 · ROCE %: 16.02%\n- **KB** — KB Financial Group Inc. · Mkt Cap: $37.39B · Price: 107.72 · P/E: 9.08 · PEG: 0.73 · Fwd P/E: 7.02 · Δ P/E: Δ 2.06\n- **BMA** — Banco Macro S.A. · Mkt Cap: $3.75B · Price: 59.65 · P/E: 12.20 · PEG: 0.27 · Fwd P/E: 5.28 · Δ P/E: Δ 6.92\n- **SKM** — SK Telecom Co., Ltd. · Mkt Cap: $11.93B · Price: 31.08 · P/E: 13.40 · Fwd P/E: 11.55 · Δ P/E: Δ 1.85 · ROCE %: 4.30%\n- **LPL** — LG Display Co., Ltd. · Mkt Cap: $2.65B · Price: 2.65 · P/E: -6.31 · Fwd P/E: 26.31 · Δ P/E: Δ -32.62 · ROCE %: 2.98%\n- **TEO** — Telecom Argentina S.A. · Mkt Cap: $1.54B · Price: 12.27 · P/E: 7.97 · Fwd P/E: 12.62 · Δ P/E: Δ -4.65 · ROCE %: 6.74%\n\n**Low debt**\n- **AEXA** — AEXA · Mkt Cap: $532.69M · Price: 10.77 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **AGNT** — AGNT, Inc · Mkt Cap: $393.67M · Price: 2.39 · P/E: -15.93 · Fwd P/E: 9.56 · Δ P/E: Δ -25.49 · ROCE %: -8.84%\n- **ANTX** — AN2 Therapeutics, Inc. · Mkt Cap: $209.07M · Price: 5.51 · P/E: -6.05 · Fwd P/E: -7.20 · Δ P/E: Δ 1.15 · ROCE %: -71.59%\n- **ATTT** — ATTT · Mkt Cap: $3.74M · Price: 3.40 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 13.68%\n- **BCV** — BCV · Mkt Cap: $119.84M · Price: 20.59 · P/E: 2.63 · PEG: 0.03 · Fwd P/E: 1.31 · Δ P/E: Δ 1.32\n- **BGY** — BGY · Mkt Cap: $464.85M · Price: 5.13 · P/E: 7.03 · PEG: 0.09 · Fwd P/E: 3.52 · Δ P/E: Δ 3.51\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "High ROE",
@@ -289,7 +289,7 @@
         "buy-today",
         "reversal"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High momentum**\n- **NXTC** — NextCure, Inc. · Mkt Cap: $96.43M · Price: 21.06 · Day %: +209.25% · Vol ×: 2.33× · Setup: 🚀 20D Breakout 🚀 52W High 📈 SMA200 Bounce · P/E: -2.96\n- **HTCR** — HeartCore Enterprises, Inc. · Mkt Cap: $4.13M · Price: 2.66 · Day %: +141.42% · Vol ×: 126.62× · Setup: 🚀 20D Breakout 📈 SMA200 Bounce · P/E: -0.83\n- **HIHO** — Highway Holdings Limited · Mkt Cap: $4.58M · Price: 0.99 · Day %: +58.33% · Vol ×: 197.40× · Setup: 🚀 20D Breakout · P/E: -3.09\n- **CLRO** — ClearOne, Inc. · Mkt Cap: $19.99M · Price: 5.44 · Day %: +37.03% · Vol ×: 194.14× · Setup: 🚀 20D Breakout · P/E: -3.20\n- **AOMC** — AOMC · Mkt Cap: - · Price: 10.81 · Day %: +22.84% · Vol ×: 4.15× · P/E: - · Fwd P/E: -\n- **NUAI** — New Era Energy & Digital, Inc. · Mkt Cap: $804.06M · Price: 5.72 · Day %: +11.94% · Vol ×: 3.97× · P/E: -5.45 · Fwd P/E: -7.50\n\n**3-month momentum**\n- **SPWR** — SunPower Inc. · Mkt Cap: $52.28M · Price: 5.59 · P/E: -0.49 · Fwd P/E: -1.77 · Δ P/E: Δ 1.28 · ROCE %: -31.12%\n- **OMEX** — Odyssey Marine Exploration, Inc. · Mkt Cap: $29.81M · Price: 12.70 · P/E: -0.92 · Fwd P/E: -13.66 · Δ P/E: Δ 12.74 · ROCE %: -\n- **AOMC** — AOMC · Mkt Cap: - · Price: 10.81 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **FLD** — Fold Holdings, Inc. · Mkt Cap: $421.23M · Price: 7.65 · P/E: -4.87 · Fwd P/E: -18.21 · Δ P/E: Δ 13.34 · ROCE %: -20.95%\n- **DFSC** — DEFSEC Technologies Inc. · Mkt Cap: $4.97M · Price: 9.73 · P/E: -0.78 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **REED** — Reed's, Inc. · Mkt Cap: $155.18M · Price: 5.30 · P/E: -3.44 · Fwd P/E: -4.69 · Δ P/E: Δ 1.25 · ROCE %: -\n\n**Top YTD**\n- **RYDE** — Ryde Group Ltd. · Mkt Cap: $2.78B · Price: 18.50 · P/E: -61.67 · Fwd P/E: -339.34 · Δ P/E: Δ 277.67 · ROCE %: -54.64%\n- **JOB** — GEE Group Inc. · Mkt Cap: $27.47M · Price: 7.50 · P/E: -23.44 · Fwd P/E: 75.00 · Δ P/E: Δ -98.44 · ROCE %: -48.39%\n- **CYPH** — Cypherpunk Technologies Inc. · Mkt Cap: $1.80B · Price: 12.08 · P/E: 5.78 · Fwd P/E: -134.22 · Δ P/E: Δ 140.00 · ROCE %: -25.89%\n- **MGRT** — MGRT · Mkt Cap: $2.35B · Price: 171.25 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 14.51%\n- **AXTI** — AXT, Inc. · Mkt Cap: $2.41B · Price: 36.60 · P/E: 74.69 · Fwd P/E: 14.36 · Δ P/E: Δ 60.33 · ROCE %: -6.40%\n- **SLGL** — Sol-Gel Technologies Ltd. · Mkt Cap: $844.72M · Price: 258.01 · P/E: -51.71 · Fwd P/E: -32.09 · Δ P/E: Δ -19.62 · ROCE %: -31.74%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High momentum**\n- **NXTC** — NextCure, Inc. · Mkt Cap: $96.43M · Price: 21.06 · Day %: +209.25% · Vol ×: 2.33× · Setup: 🚀 20D Breakout 🚀 52W High 📈 SMA200 Bounce · P/E: -2.96\n- **CMRC** — Commerce.com, Inc. · Mkt Cap: $346.75M · Price: 4.16 · Day %: +28.00% · Vol ×: 47.63× · Setup: 🚀 20D Breakout · P/E: -52.00\n- **KXIN** — Kaixin Holdings · Mkt Cap: $244.38M · Price: 5.80 · Day %: +25.54% · Vol ×: 1.82× · Setup: 🚀 20D Breakout · P/E: 0.24\n- **AGLT** — AGLT · Mkt Cap: $4.06B · Price: 17.86 · Day %: +22.83% · Vol ×: 2.41× · Setup: 🚀 20D Breakout · P/E: -\n- **TXMD** — TherapeuticsMD, Inc. · Mkt Cap: $24.65M · Price: 2.13 · Day %: +18.99% · Vol ×: 4.09× · Setup: 🚀 20D Breakout 📈 SMA50 Bounce 📈 SMA200 Bounce · P/E: 213.00\n- **MAAS** — MAAS · Mkt Cap: $10.74B · Price: 24.30 · Day %: +18.94% · Vol ×: 2.32× · Setup: 🚀 20D Breakout 🚀 52W High · P/E: -0.21\n\n**3-month momentum**\n- **SPWR** — SunPower Inc. · Mkt Cap: $67.25M · Price: 7.19 · P/E: -0.63 · Fwd P/E: -2.28 · Δ P/E: Δ 1.65 · ROCE %: -31.12%\n- **OMEX** — Odyssey Marine Exploration, Inc. · Mkt Cap: $29.81M · Price: 12.70 · P/E: -0.92 · Fwd P/E: -13.66 · Δ P/E: Δ 12.74 · ROCE %: -\n- **AOMC** — AOMC · Mkt Cap: - · Price: 10.85 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **DFSC** — DEFSEC Technologies Inc. · Mkt Cap: $5.21M · Price: 10.21 · P/E: -0.82 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **REED** — Reed's, Inc. · Mkt Cap: $164.55M · Price: 5.62 · P/E: -3.65 · Fwd P/E: -4.97 · Δ P/E: Δ 1.32 · ROCE %: -\n- **GGRP** — The Glimpse Group Inc · Mkt Cap: $113.92M · Price: 5.25 · P/E: -7.50 · Fwd P/E: - · Δ P/E: - · ROCE %: -16.19%\n\n**Top YTD**\n- **RYDE** — Ryde Group Ltd. · Mkt Cap: $2.87B · Price: 19.10 · P/E: -63.67 · Fwd P/E: -350.35 · Δ P/E: Δ 286.68 · ROCE %: -54.64%\n- **CYPH** — Cypherpunk Technologies Inc. · Mkt Cap: $2.03B · Price: 13.59 · P/E: 6.50 · Fwd P/E: -151.00 · Δ P/E: Δ 157.50 · ROCE %: -25.89%\n- **JOB** — GEE Group Inc. · Mkt Cap: $26.92M · Price: 7.35 · P/E: -22.97 · Fwd P/E: 73.50 · Δ P/E: Δ -96.47 · ROCE %: -48.39%\n- **MGRT** — MGRT · Mkt Cap: $2.29B · Price: 166.19 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 14.51%\n- **SLGL** — Sol-Gel Technologies Ltd. · Mkt Cap: $834.80M · Price: 254.98 · P/E: -51.10 · Fwd P/E: -31.71 · Δ P/E: Δ -19.39 · ROCE %: -31.74%\n- **AXTI** — AXT, Inc. · Mkt Cap: $2.31B · Price: 35.21 · P/E: 71.86 · Fwd P/E: 13.82 · Δ P/E: Δ 58.04 · ROCE %: -6.40%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "High momentum",
@@ -320,7 +320,7 @@
         "reversal",
         "undervalued"
       ],
-      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **ECO**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High dividend\n- **WIMI**\n  Setup: 3-month momentum, Multi-EMA breakout\n  Also strong on: Low P/E (value), Low P/B\n- **MU**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High earnings growth\n- **OMEX**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High ROE, Low EV/EBITDA\n- **RLYB**\n  Setup: High momentum, 3-month momentum\n  Also strong on: Low P/E (value), Low EV/EBITDA\n- **IPSC**\n  Setup: Top YTD, Multi-EMA breakout\n  Also strong on: High revenue growth\n- **JOB**\n  Setup: High momentum, Top YTD, Multi-EMA breakout\n- **CYPH**\n  Setup: Top YTD\n  Also strong on: High ROE, Low debt\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
+      "answer": "Here are setups where HeRAI's technical and fundamental screens currently agree (ranked by how many independent signals line up):\n\n- **MU**\n  Setup: Top YTD\n  Also strong on: High ROE, High free cash flow, High earnings growth\n- **OMEX**\n  Setup: 3-month momentum, Top YTD\n  Also strong on: High ROE, Low EV/EBITDA\n- **ECO**\n  Setup: Top YTD\n  Also strong on: High ROE, High earnings growth, High dividend\n- **KXIN**\n  Setup: High momentum, 3-month momentum\n  Also strong on: High revenue growth, Low P/E (value)\n- **MAAS**\n  Setup: High momentum, Top YTD, Golden cross\n  Also strong on: High revenue growth\n- **CURI**\n  Setup: Multi-EMA breakout\n  Also strong on: High earnings growth, High dividend\n- **WIMI**\n  Setup: 3-month momentum\n  Also strong on: Low P/E (value), Low P/B\n- **CYPH**\n  Setup: Top YTD\n  Also strong on: High ROE, Low debt\n\nThis is a data-driven shortlist to research further, not a buy or sell call. Entry / stop / target levels are derived from HeRAI's own swing screener rows so the payoff profile stays grounded in the underlying chart setup — open a ticker for the full picture before acting.",
       "sources": [
         {
           "title": "Top YTD",
@@ -331,36 +331,24 @@
           "url": "/usa/screens/high-roe.html"
         },
         {
-          "title": "High earnings growth",
-          "url": "/usa/screens/high-earnings-growth.html"
+          "title": "High free cash flow",
+          "url": "/usa/screens/high-fcf.html"
         },
         {
-          "title": "High dividend",
-          "url": "/usa/screens/high-dividend.html"
+          "title": "High earnings growth",
+          "url": "/usa/screens/high-earnings-growth.html"
         },
         {
           "title": "3-month momentum",
           "url": "/usa/screens/momentum-3m.html"
         },
         {
-          "title": "Multi-EMA breakout",
-          "url": "/usa/screens/ema-multi-up-5d.html"
-        },
-        {
-          "title": "Low P/E (value)",
-          "url": "/usa/screens/low-pe.html"
-        },
-        {
-          "title": "Low P/B",
-          "url": "/usa/screens/low-pb.html"
-        },
-        {
-          "title": "High free cash flow",
-          "url": "/usa/screens/high-fcf.html"
-        },
-        {
           "title": "Low EV/EBITDA",
           "url": "/usa/screens/low-ev-ebitda.html"
+        },
+        {
+          "title": "High dividend",
+          "url": "/usa/screens/high-dividend.html"
         },
         {
           "title": "High momentum",
@@ -369,6 +357,22 @@
         {
           "title": "High revenue growth",
           "url": "/usa/screens/high-rev-growth.html"
+        },
+        {
+          "title": "Low P/E (value)",
+          "url": "/usa/screens/low-pe.html"
+        },
+        {
+          "title": "Golden cross",
+          "url": "/usa/screens/golden-cross.html"
+        },
+        {
+          "title": "Multi-EMA breakout",
+          "url": "/usa/screens/ema-multi-up-5d.html"
+        },
+        {
+          "title": "Low P/B",
+          "url": "/usa/screens/low-pb.html"
         },
         {
           "title": "Low debt",
@@ -391,7 +395,7 @@
         "undervalued",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High dividend**\n- **PSEC** — Prospect Capital Corporation · Mkt Cap: $707.38M · Price: 1.27 · P/E: -9.07 · Fwd P/E: 4.10 · Δ P/E: Δ -13.17 · ROCE %: -\n- **CIM** — Chimera Investment Corporation · Mkt Cap: $556.69M · Price: 6.65 · P/E: -2.15 · PEG: -0.1 · Fwd P/E: 3.57 · Δ P/E: Δ -5.72\n- **ECC** — Eagle Point Credit Company · Mkt Cap: $332.13M · Price: 2.49 · P/E: -1.92 · Fwd P/E: 3.41 · Δ P/E: Δ -5.33 · ROCE %: -\n- **DHT** — DHT Holdings, Inc. · Mkt Cap: $3.80B · Price: 23.58 · P/E: 5.43 · PEG: 0.11 · Fwd P/E: 7.06 · Δ P/E: Δ -1.63\n- **SAR** — Saratoga Investment Corp. · Mkt Cap: $148.91M · Price: 9.57 · P/E: -34.18 · Fwd P/E: 4.58 · Δ P/E: Δ -38.76 · ROCE %: -\n- **ARR** — ARMOUR Residential REIT, Inc. · Mkt Cap: $1.76B · Price: 11.86 · P/E: 237.20 · Fwd P/E: 4.14 · Δ P/E: Δ 233.06 · ROCE %: -\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**High dividend**\n- **PSEC** — Prospect Capital Corporation · Mkt Cap: $696.24M · Price: 1.25 · P/E: -8.93 · Fwd P/E: 4.03 · Δ P/E: Δ -12.96 · ROCE %: -\n- **CIM** — Chimera Investment Corporation · Mkt Cap: $565.90M · Price: 6.76 · P/E: -2.19 · PEG: -0.1 · Fwd P/E: 3.62 · Δ P/E: Δ -5.81\n- **ECC** — Eagle Point Credit Company · Mkt Cap: $337.46M · Price: 2.53 · P/E: -1.95 · Fwd P/E: 3.47 · Δ P/E: Δ -5.42 · ROCE %: -\n- **DHT** — DHT Holdings, Inc. · Mkt Cap: $3.85B · Price: 23.87 · P/E: 5.50 · PEG: 0.11 · Fwd P/E: 7.14 · Δ P/E: Δ -1.64\n- **SAR** — Saratoga Investment Corp. · Mkt Cap: $149.06M · Price: 9.58 · P/E: -34.21 · Fwd P/E: 4.58 · Δ P/E: Δ -38.79 · ROCE %: -\n- **ARR** — ARMOUR Residential REIT, Inc. · Mkt Cap: $1.76B · Price: 11.87 · P/E: 237.40 · Fwd P/E: 4.15 · Δ P/E: Δ 233.25 · ROCE %: -\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "High dividend",
@@ -433,7 +437,7 @@
         "good-entry",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**RSI oversold**\n- **NCL** — NCL · Mkt Cap: - · Price: 0.00 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -87.64%\n- **DAVI** — DAVI · Mkt Cap: $6.25M · Price: 0.25 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **NHIC** — NHIC · Mkt Cap: $180.62M · Price: 8.64 · P/E: 43.20 · Fwd P/E: - · Δ P/E: - · ROCE %: -1.00%\n- **ZOAR** — ZOAR · Mkt Cap: - · Price: 2.21 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIII** — BIII · Mkt Cap: $139.03M · Price: 6.70 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIO-B** — Bio-Rad Laboratories, Inc. · Mkt Cap: $1.83B · Price: 361.53 · P/E: 9.60 · PEG: 0.72 · Fwd P/E: 8.09 · Δ P/E: Δ 1.51\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**RSI oversold**\n- **NCL** — NCL · Mkt Cap: - · Price: 0.00 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -87.64%\n- **DAVI** — DAVI · Mkt Cap: $5.75M · Price: 0.23 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **NHIC** — NHIC · Mkt Cap: $180.62M · Price: 8.64 · P/E: 43.20 · Fwd P/E: - · Δ P/E: - · ROCE %: -1.00%\n- **NTH** — NTH · Mkt Cap: - · Price: 3.23 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIII** — BIII · Mkt Cap: $130.52M · Price: 6.29 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **BIO-B** — Bio-Rad Laboratories, Inc. · Mkt Cap: $1.83B · Price: 361.53 · P/E: 9.60 · PEG: 0.72 · Fwd P/E: 8.09 · Δ P/E: Δ 1.51\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "RSI oversold",
@@ -457,7 +461,7 @@
         "reversal-oversold",
         "quality"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Near 52-week low**\n- **AVZO** — Avenzo Therapeutics, Inc. · Mkt Cap: $695.26M · Price: 6.67 · P/E: -4.76 · Fwd P/E: - · Δ P/E: - · ROCE %: -80.26%\n- **RLYB** — Rallybio Corporation · Mkt Cap: $20.82M · Price: 6.94 · P/E: 0.75 · Fwd P/E: -1.29 · Δ P/E: Δ 2.04 · ROCE %: -56.97%\n- **PARA** — Parabolic Technologies, Inc. · Mkt Cap: $1.53M · Price: 2.25 · P/E: 0.00 · Fwd P/E: -0.00 · Δ P/E: Δ 0.00 · ROCE %: -14.42%\n- **ABTS** — Abits Group Inc. · Mkt Cap: $2.03M · Price: 0.57 · P/E: -0.31 · PEG: -0.01 · Fwd P/E: - · Δ P/E: -\n- **ACIU** — AC Immune SA · Mkt Cap: $172.01M · Price: 1.73 · P/E: -3.93 · Fwd P/E: 2.52 · Δ P/E: Δ -6.45 · ROCE %: -115.62%\n- **ADBT** — Advasa Holdings, Inc. · Mkt Cap: $38.84M · Price: 0.08 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 5.80%\n\n**Low P/E (value)**\n- **AIFU** — AIFU · Mkt Cap: $8.87M · Price: 13.20 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -\n- **AUUD** — Auddia Inc. · Mkt Cap: $298.43K · Price: 0.60 · P/E: 0.01 · Fwd P/E: -0.32 · Δ P/E: Δ 0.33 · ROCE %: -\n- **AVX** — Avax One Technology Ltd. · Mkt Cap: $32.05M · Price: 3.38 · P/E: 0.01 · Fwd P/E: 0.01 · Δ P/E: Δ 0.00 · ROCE %: -11.59%\n- **BNC** — BNB Standard Corporation · Mkt Cap: $149.25M · Price: 3.06 · P/E: 0.01 · Fwd P/E: 0.65 · Δ P/E: Δ -0.64 · ROCE %: -48.47%\n- **BON** — BON · Mkt Cap: $8.94M · Price: 1.10 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -2.69%\n- **CETX** — Cemtrex, Inc. · Mkt Cap: $2.86M · Price: 1.66 · P/E: 0.01 · Fwd P/E: 3.02 · Δ P/E: Δ -3.01 · ROCE %: 2.13%\n\n**Low P/B**\n- **NIVF** — NewGenIvf Group Limited · Mkt Cap: $525.87K · Price: 0.01 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: 0.00 · Δ P/E: Δ -0.00\n- **RUBI** — Rubico Inc. · Mkt Cap: $1.46M · Price: 0.93 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 9.99%\n- **VIVK** — Vivakor, Inc. · Mkt Cap: $7.40M · Price: 0.72 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -44.75%\n- **YYAI** — AiRWA Inc. · Mkt Cap: $3.34M · Price: 0.73 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: - · Δ P/E: -\n- **ENLV** — Enlivex Ltd. · Mkt Cap: $573.69K · Price: 0.30 · P/E: 0.00 · Fwd P/E: -0.38 · Δ P/E: Δ 0.38 · ROCE %: -0.65%\n- **VWAV** — VisionWave Holdings, Inc. · Mkt Cap: $25.28M · Price: 1.18 · P/E: 0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 57.15%\n\n**Low EV/EBITDA**\n- **CLIR** — ClearSign Technologies Corporation · Mkt Cap: $13.41M · Price: 1.97 · P/E: -0.20 · Fwd P/E: -3.75 · Δ P/E: Δ 3.55 · ROCE %: -69.51%\n- **ALP** — Alpha Compute Corp · Mkt Cap: $3.16M · Price: 2.04 · P/E: -0.01 · Fwd P/E: -12.00 · Δ P/E: Δ 11.99 · ROCE %: -\n- **CRIS** — Curis, Inc. · Mkt Cap: $7.51M · Price: 0.79 · P/E: 0.05 · Fwd P/E: -0.22 · Δ P/E: Δ 0.27 · ROCE %: -96.99%\n- **AQMS** — Aqua Metals, Inc. · Mkt Cap: $1.44M · Price: 0.40 · P/E: -0.40 · Fwd P/E: -0.25 · Δ P/E: Δ -0.15 · ROCE %: -\n- **GNLN** — Greenlane Holdings, Inc. · Mkt Cap: $1.12M · Price: 1.04 · P/E: 0.02 · Fwd P/E: -0.19 · Δ P/E: Δ 0.21 · ROCE %: -80.10%\n- **AVTX** — Avalo Therapeutics, Inc. · Mkt Cap: $430.20M · Price: 7.44 · P/E: -3.29 · Fwd P/E: -2.84 · Δ P/E: Δ -0.45 · ROCE %: -70.45%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Near 52-week low**\n- **AVZO** — Avenzo Therapeutics, Inc. · Mkt Cap: $706.72M · Price: 6.78 · P/E: -4.84 · Fwd P/E: - · Δ P/E: - · ROCE %: -80.26%\n- **RLYB** — Rallybio Corporation · Mkt Cap: $20.01M · Price: 6.67 · P/E: 0.72 · Fwd P/E: -1.24 · Δ P/E: Δ 1.96 · ROCE %: -56.97%\n- **PARA** — Parabolic Technologies, Inc. · Mkt Cap: $1.46M · Price: 2.14 · P/E: 0.00 · Fwd P/E: -0.00 · Δ P/E: Δ 0.00 · ROCE %: -14.42%\n- **ADBT** — Advasa Holdings, Inc. · Mkt Cap: $29.13M · Price: 0.06 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 5.80%\n- **AGRZ** — AGRZ · Mkt Cap: $1.08M · Price: 0.99 · P/E: - · Fwd P/E: - · Δ P/E: - · ROCE %: 34.46%\n- **AGXI** — Ace Green Holdings, Inc. · Mkt Cap: $197.14M · Price: 6.05 · P/E: -55.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 15.77%\n\n**Low P/E (value)**\n- **AIFU** — AIFU · Mkt Cap: $8.69M · Price: 12.94 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -\n- **AUUD** — Auddia Inc. · Mkt Cap: $278.53K · Price: 0.56 · P/E: 0.01 · Fwd P/E: -0.29 · Δ P/E: Δ 0.30 · ROCE %: -\n- **AVX** — Avax One Technology Ltd. · Mkt Cap: $30.81M · Price: 3.25 · P/E: 0.01 · Fwd P/E: 0.01 · Δ P/E: Δ 0.00 · ROCE %: -11.59%\n- **BNC** — BNB Standard Corporation · Mkt Cap: $144.37M · Price: 2.96 · P/E: 0.01 · Fwd P/E: 0.63 · Δ P/E: Δ -0.62 · ROCE %: -48.47%\n- **BON** — BON · Mkt Cap: $8.70M · Price: 1.07 · P/E: 0.01 · Fwd P/E: 0.02 · Δ P/E: Δ -0.01 · ROCE %: -2.28%\n- **CETX** — Cemtrex, Inc. · Mkt Cap: $2.93M · Price: 1.70 · P/E: 0.01 · Fwd P/E: 3.09 · Δ P/E: Δ -3.08 · ROCE %: 2.13%\n\n**Low P/B**\n- **NIVF** — NewGenIvf Group Limited · Mkt Cap: $525.87K · Price: 0.01 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: 0.00 · Δ P/E: Δ -0.00\n- **RUBI** — Rubico Inc. · Mkt Cap: $1.23M · Price: 0.78 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 9.99%\n- **VIVK** — Vivakor, Inc. · Mkt Cap: $6.78M · Price: 0.66 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -44.75%\n- **YYAI** — AiRWA Inc. · Mkt Cap: $3.44M · Price: 0.75 · P/E: -0.00 · PEG: -0.0 · Fwd P/E: - · Δ P/E: -\n- **ENLV** — Enlivex Ltd. · Mkt Cap: $535.45K · Price: 0.28 · P/E: 0.00 · Fwd P/E: -0.36 · Δ P/E: Δ 0.36 · ROCE %: -0.65%\n- **VWAV** — VisionWave Holdings, Inc. · Mkt Cap: $25.06M · Price: 1.17 · P/E: 0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 57.15%\n\n**Low EV/EBITDA**\n- **CLIR** — ClearSign Technologies Corporation · Mkt Cap: $13.62M · Price: 2.00 · P/E: -0.21 · Fwd P/E: -3.81 · Δ P/E: Δ 3.60 · ROCE %: -69.51%\n- **ALP** — Alpha Compute Corp · Mkt Cap: $3.13M · Price: 2.02 · P/E: -0.01 · Fwd P/E: -11.88 · Δ P/E: Δ 11.87 · ROCE %: -\n- **CRIS** — Curis, Inc. · Mkt Cap: $5.61M · Price: 0.59 · P/E: 0.04 · Fwd P/E: -0.16 · Δ P/E: Δ 0.20 · ROCE %: -96.99%\n- **AQMS** — Aqua Metals, Inc. · Mkt Cap: $1.48M · Price: 0.41 · P/E: -0.41 · Fwd P/E: -0.26 · Δ P/E: Δ -0.15 · ROCE %: -\n- **GNLN** — Greenlane Holdings, Inc. · Mkt Cap: $1.05M · Price: 0.98 · P/E: 0.02 · Fwd P/E: -0.18 · Δ P/E: Δ 0.20 · ROCE %: -80.10%\n- **AVTX** — Avalo Therapeutics, Inc. · Mkt Cap: $426.16M · Price: 7.37 · P/E: -3.26 · Fwd P/E: -2.82 · Δ P/E: Δ -0.44 · ROCE %: -70.45%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "Near 52-week low",
@@ -492,7 +496,7 @@
         "momentum",
         "buy-today"
       ],
-      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Small caps**\n- **WOK** — WOK · Mkt Cap: $113 · Price: 1.10 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -4.23%\n- **HUBC** — HUBC · Mkt Cap: $218 · Price: 0.10 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 27.01%\n- **ELPW** — ELPW · Mkt Cap: $908 · Price: 0.78 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **SXTC** — SXTC · Mkt Cap: $7.54K · Price: 0.63 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -23.43%\n- **GMEX** — GMEX · Mkt Cap: $12.43K · Price: 0.53 · P/E: -0.02 · Fwd P/E: - · Δ P/E: - · ROCE %: -17.77%\n- **PAVS** — PAVS · Mkt Cap: $14.13K · Price: 2.45 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -9.81%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
+      "answer": "Here are current ideas straight from HeRAI's screeners (already computed from the latest data):\n\n**Small caps**\n- **WOK** — WOK · Mkt Cap: $114 · Price: 1.11 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -4.23%\n- **HUBC** — HUBC · Mkt Cap: $218 · Price: 0.10 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: 27.01%\n- **ELPW** — ELPW · Mkt Cap: $978 · Price: 0.84 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -\n- **SXTC** — SXTC · Mkt Cap: $4.91K · Price: 0.41 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -23.43%\n- **GMEX** — GMEX · Mkt Cap: $10.79K · Price: 0.46 · P/E: -0.02 · Fwd P/E: - · Δ P/E: - · ROCE %: -17.77%\n- **OMH** — OMH · Mkt Cap: $13.86K · Price: 0.03 · P/E: -0.00 · Fwd P/E: - · Δ P/E: - · ROCE %: -105.12%\n\nThese are screener-generated ideas to research, not buy/sell advice. Open a ticker for full analysis.",
       "sources": [
         {
           "title": "Small caps",
